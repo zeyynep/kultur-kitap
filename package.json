@@ -1,0 +1,50 @@
+{
+  "name": "kultur-kitap",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "İş Kültür Yayınları web deneyiminin eğitim amaçlı yeniden oluşturulması (Nuxt 3 + Express + Firebase)",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm:api:dev\" \"npm:web:dev\"",
+    "web:dev": "nuxt dev",
+    "api:dev": "tsx watch server-api/index.ts",
+    "api:start": "tsx server-api/index.ts",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "start": "concurrently -n api,web \"npm:api:start\" \"node .output/server/index.mjs\"",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck && tsc -p server-api/tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "seed:covers": "tsx scripts/generate-covers.ts",
+    "seed:data": "tsx scripts/generate-data.ts"
+  },
+  "dependencies": {
+    "@fontsource/open-sans": "^5.3.1",
+    "@fontsource/roboto-condensed": "^5.3.1",
+    "@pinia/nuxt": "^0.11.3",
+    "concurrently": "^10.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "nuxt": "^3.21.11",
+    "pinia": "^3.0.4",
+    "tsx": "^4.23.16",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/supertest": "^7.2.1",
+    "eslint": "^10.17.0",
+    "playwright-core": "^1.66.1",
+    "supertest": "^7.3.2",
+    "typescript": "~5.8",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^2.2.12"
+  }
+}

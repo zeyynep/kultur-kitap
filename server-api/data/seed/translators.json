@@ -1,0 +1,62 @@
+[
+  {
+    "id": "trn-001",
+    "name": "Ayşe Demirel",
+    "slug": "ayse-demirel",
+    "biography": "Rusçadan çeviriler yapan çevirmen. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-002",
+    "name": "Mehmet Kaya",
+    "slug": "mehmet-kaya",
+    "biography": "Almancadan edebiyat ve felsefe çevirileri yapar. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-003",
+    "name": "Zeynep Aral",
+    "slug": "zeynep-aral",
+    "biography": "İngilizceden roman ve deneme çevirmeni. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-004",
+    "name": "Can Ertürk",
+    "slug": "can-erturk",
+    "biography": "Fransızcadan klasik metinler çevirir. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-005",
+    "name": "Elif Tunalı",
+    "slug": "elif-tunali",
+    "biography": "Çocuk edebiyatı çevirmeni. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-006",
+    "name": "Burak Sezgin",
+    "slug": "burak-sezgin",
+    "biography": "Antik Yunanca ve Latinceden çeviriler yapar. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-007",
+    "name": "Selin Akbaş",
+    "slug": "selin-akbas",
+    "biography": "İspanyolca ve İtalyancadan çeviri yapar. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-008",
+    "name": "Kerem Uysal",
+    "slug": "kerem-uysal",
+    "biography": "Bilim ve iktisat metinleri çevirmeni. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-009",
+    "name": "Deniz Okan",
+    "slug": "deniz-okan",
+    "biography": "Osmanlı Türkçesinden günümüz Türkçesine aktarım çalışmaları yapar. (Kurgusal örnek çevirmen)"
+  },
+  {
+    "id": "trn-010",
+    "name": "Nil Erdem",
+    "slug": "nil-erdem",
+    "biography": "İngilizceden çağdaş roman çevirmeni. (Kurgusal örnek çevirmen)"
+  }
+]

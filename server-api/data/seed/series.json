@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ser-001",
+    "name": "Hasan Âli Yücel Klasikler Dizisi",
+    "slug": "hasan-ali-yucel-klasikler-dizisi",
+    "description": "Dünya düşünce ve edebiyat klasiklerini titiz çevirilerle bir araya getiren köklü dizi.",
+    "color": "#f3ecd8"
+  },
+  {
+    "id": "ser-002",
+    "name": "Modern Klasikler Dizisi",
+    "slug": "modern-klasikler-dizisi",
+    "description": "19. ve 20. yüzyılın kalıcı roman, öykü ve denemelerinden oluşan dizi.",
+    "color": "#2b4b7e"
+  },
+  {
+    "id": "ser-003",
+    "name": "Türk Edebiyatı Klasikleri Dizisi",
+    "slug": "turk-edebiyati-klasikleri-dizisi",
+    "description": "Tanzimat’tan Cumhuriyet’e Türk edebiyatının temel yapıtları, günümüz okuruna uygun hazırlanmış baskılarla.",
+    "color": "#7a2e2e"
+  },
+  {
+    "id": "ser-004",
+    "name": "Çocuk Klasikleri Dizisi",
+    "slug": "is-cocuk-klasikleri-dizisi",
+    "description": "Dünya çocuk edebiyatının sevilen klasikleri, renkli ve okunaklı baskılarla.",
+    "color": "#f2a93b"
+  },
+  {
+    "id": "ser-005",
+    "name": "Kılavuz Dizisi",
+    "slug": "kilavuz-dizisi",
+    "description": "Tarih, sanat ve kültür konularında kısa ve anlaşılır giriş kitapları.",
+    "color": "#2f7d6d"
+  },
+  {
+    "id": "ser-006",
+    "name": "Bilim Dizisi",
+    "slug": "bilim-dizisi",
+    "description": "Bilimin temel metinleri ve popüler bilim kitapları.",
+    "color": "#1f6f9f"
+  },
+  {
+    "id": "ser-007",
+    "name": "Özel Dizi",
+    "slug": "ozel-dizi",
+    "description": "Özel tasarımlı, sınırlı sayıda basılan albüm ve armağan kitaplar.",
+    "color": "#4b3b6b"
+  }
+]

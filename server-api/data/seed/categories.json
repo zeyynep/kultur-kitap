@@ -1,0 +1,587 @@
+[
+  {
+    "id": "cat-100-temel-eser",
+    "name": "100 Temel Eser",
+    "slug": "100-temel-eser",
+    "description": "Okul çağından itibaren okunması önerilen temel yapıtlar.",
+    "parentId": null,
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-21-yuzyil-kitapligi",
+    "name": "21.Yüzyıl Kitaplığı",
+    "slug": "21-yuzyil-kitapligi",
+    "description": "Yeni yüzyılın sorularına yanıt arayan güncel düşünce kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-ani",
+    "name": "Anı",
+    "slug": "ani",
+    "description": "Tanıklıklar, hatıratlar ve otobiyografik metinler.",
+    "parentId": null,
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-ataturk",
+    "name": "Atatürk",
+    "slug": "ataturk",
+    "description": "Atatürk’ün yapıtları ve Cumhuriyet’in kuruluş dönemine ilişkin kitaplar.",
+    "parentId": null,
+    "image": null,
+    "order": 4
+  },
+  {
+    "id": "cat-bilim-dizisi",
+    "name": "Bilim Dizisi",
+    "slug": "bilim-dizisi",
+    "description": "Bilim tarihinin dönüm noktası metinleri ve popüler bilim kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 5
+  },
+  {
+    "id": "cat-biyografi",
+    "name": "Biyografi",
+    "slug": "biyografi",
+    "description": "Düşünce, sanat ve bilim insanlarının yaşam öyküleri.",
+    "parentId": null,
+    "image": null,
+    "order": 6
+  },
+  {
+    "id": "cat-cagdas-dunya-edebiyati",
+    "name": "Çağdaş Dünya Edebiyatı",
+    "slug": "cagdas-dunya-edebiyati",
+    "description": "Dünya edebiyatının güncel ve ödüllü seslerinden seçkiler.",
+    "parentId": null,
+    "image": null,
+    "order": 7
+  },
+  {
+    "id": "cat-cocuk-okul-cagi",
+    "name": "Çocuk – Okul Çağı",
+    "slug": "cocuk-okul-cagi",
+    "description": "Okul çağındaki okurlar için edebiyat, bilim ve çizgi roman kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 8
+  },
+  {
+    "id": "cat-edebiyat-cocuk-okul-cagi",
+    "name": "Edebiyat",
+    "slug": "edebiyat-cocuk-okul-cagi",
+    "description": "Çocuk – Okul Çağı kategorisindeki edebiyat kitapları.",
+    "parentId": "cat-cocuk-okul-cagi",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-populer-bilim-cocuk-okul-cagi",
+    "name": "Popüler Bilim",
+    "slug": "populer-bilim-cocuk-okul-cagi",
+    "description": "Çocuk – Okul Çağı kategorisindeki popüler bilim kitapları.",
+    "parentId": "cat-cocuk-okul-cagi",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-cizgi-roman",
+    "name": "Çizgi Roman",
+    "slug": "cizgi-roman",
+    "description": "Çocuk – Okul Çağı kategorisindeki çizgi roman kitapları.",
+    "parentId": "cat-cocuk-okul-cagi",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-cocuk-okul-oncesi",
+    "name": "Çocuk – Okul Öncesi",
+    "slug": "cocuk-okul-oncesi",
+    "description": "Okul öncesi dönem için hareketli, sesli ve etkinlikli kitaplar.",
+    "parentId": null,
+    "image": null,
+    "order": 9
+  },
+  {
+    "id": "cat-hareketli-kitaplar",
+    "name": "Hareketli Kitaplar",
+    "slug": "hareketli-kitaplar",
+    "description": "Çocuk – Okul Öncesi kategorisindeki hareketli kitaplar kitapları.",
+    "parentId": "cat-cocuk-okul-oncesi",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-sesli-kitaplar",
+    "name": "Sesli Kitaplar",
+    "slug": "sesli-kitaplar",
+    "description": "Çocuk – Okul Öncesi kategorisindeki sesli kitaplar kitapları.",
+    "parentId": "cat-cocuk-okul-oncesi",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-etkinlik-kitaplari",
+    "name": "Etkinlik Kitapları",
+    "slug": "etkinlik-kitaplari",
+    "description": "Çocuk – Okul Öncesi kategorisindeki etkinlik kitapları kitapları.",
+    "parentId": "cat-cocuk-okul-oncesi",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-uc-boyutlu-kitaplar",
+    "name": "Üç Boyutlu Kitaplar",
+    "slug": "uc-boyutlu-kitaplar",
+    "description": "Çocuk – Okul Öncesi kategorisindeki üç boyutlu kitaplar kitapları.",
+    "parentId": "cat-cocuk-okul-oncesi",
+    "image": null,
+    "order": 4
+  },
+  {
+    "id": "cat-cocuk-resimli-kitaplar",
+    "name": "Çocuk – Resimli Kitaplar",
+    "slug": "cocuk-resimli-kitaplar",
+    "description": "Görselleriyle hikâye anlatan resimli çocuk kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 10
+  },
+  {
+    "id": "cat-felsefe",
+    "name": "Felsefe",
+    "slug": "felsefe",
+    "description": "Antik çağdan modern döneme felsefenin temel metinleri.",
+    "parentId": null,
+    "image": null,
+    "order": 11
+  },
+  {
+    "id": "cat-genc-yetiskinler",
+    "name": "Genç Yetişkinler",
+    "slug": "genc-yetiskinler",
+    "description": "Genç okurlar için macera, bilimkurgu ve dönüşüm hikâyeleri.",
+    "parentId": null,
+    "image": null,
+    "order": 12
+  },
+  {
+    "id": "cat-hasan-ali-yucel-klasikleri",
+    "name": "Hasan Âli Yücel Klasikleri",
+    "slug": "hasan-ali-yucel-klasikleri",
+    "description": "Dünya klasiklerinin titiz çevirilerle yayımlandığı köklü dizi.",
+    "parentId": null,
+    "image": null,
+    "order": 13
+  },
+  {
+    "id": "cat-roman-hasan-ali-yucel-klasikleri",
+    "name": "Roman",
+    "slug": "roman-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki roman kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-oyku-hasan-ali-yucel-klasikleri",
+    "name": "Öykü",
+    "slug": "oyku-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki öykü kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-siir-hasan-ali-yucel-klasikleri",
+    "name": "Şiir",
+    "slug": "siir-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki şiir kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-tiyatro-hasan-ali-yucel-klasikleri",
+    "name": "Tiyatro",
+    "slug": "tiyatro-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki tiyatro kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 4
+  },
+  {
+    "id": "cat-felsefe-hasan-ali-yucel-klasikleri",
+    "name": "Felsefe",
+    "slug": "felsefe-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki felsefe kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 5
+  },
+  {
+    "id": "cat-deneme-hasan-ali-yucel-klasikleri",
+    "name": "Deneme",
+    "slug": "deneme-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki deneme kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 6
+  },
+  {
+    "id": "cat-tarih-hasan-ali-yucel-klasikleri",
+    "name": "Tarih",
+    "slug": "tarih-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki tarih kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 7
+  },
+  {
+    "id": "cat-bilim-hasan-ali-yucel-klasikleri",
+    "name": "Bilim",
+    "slug": "bilim-hasan-ali-yucel-klasikleri",
+    "description": "Hasan Âli Yücel Klasikleri kategorisindeki bilim kitapları.",
+    "parentId": "cat-hasan-ali-yucel-klasikleri",
+    "image": null,
+    "order": 8
+  },
+  {
+    "id": "cat-inceleme-arastirma",
+    "name": "İnceleme Araştırma",
+    "slug": "inceleme-arastirma",
+    "description": "İktisat, psikoloji, siyaset ve popüler bilim alanlarında inceleme kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 14
+  },
+  {
+    "id": "cat-iktisat",
+    "name": "İktisat",
+    "slug": "iktisat",
+    "description": "İnceleme Araştırma kategorisindeki iktisat kitapları.",
+    "parentId": "cat-inceleme-arastirma",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-siyaset-ve-sosyoloji",
+    "name": "Siyaset ve Sosyoloji",
+    "slug": "siyaset-ve-sosyoloji",
+    "description": "İnceleme Araştırma kategorisindeki siyaset ve sosyoloji kitapları.",
+    "parentId": "cat-inceleme-arastirma",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-populer-bilim",
+    "name": "Popüler Bilim",
+    "slug": "populer-bilim",
+    "description": "İnceleme Araştırma kategorisindeki popüler bilim kitapları.",
+    "parentId": "cat-inceleme-arastirma",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-is-cocuk-klasikleri",
+    "name": "İş Çocuk Klasikleri",
+    "slug": "is-cocuk-klasikleri",
+    "description": "Çocuk edebiyatının dünya klasikleri.",
+    "parentId": null,
+    "image": null,
+    "order": 15
+  },
+  {
+    "id": "cat-is-dunyasi",
+    "name": "İş Dünyası",
+    "slug": "is-dunyasi",
+    "description": "Yönetim, liderlik ve ekonomi üzerine kitaplar.",
+    "parentId": null,
+    "image": null,
+    "order": 16
+  },
+  {
+    "id": "cat-kitap-setleri",
+    "name": "Kitap Setleri",
+    "slug": "kitap-setleri",
+    "description": "Birlikte okunmak üzere hazırlanmış kutulu setler.",
+    "parentId": null,
+    "image": null,
+    "order": 17
+  },
+  {
+    "id": "cat-cocuk-setleri",
+    "name": "Çocuk Setleri",
+    "slug": "cocuk-setleri",
+    "description": "Kitap Setleri kategorisindeki çocuk setleri kitapları.",
+    "parentId": "cat-kitap-setleri",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-kilavuz-dizisi",
+    "name": "Kılavuz Dizisi",
+    "slug": "kilavuz-dizisi",
+    "description": "Konulara kısa ve anlaşılır girişler.",
+    "parentId": null,
+    "image": null,
+    "order": 18
+  },
+  {
+    "id": "cat-modern-klasikler",
+    "name": "Modern Klasikler",
+    "slug": "modern-klasikler",
+    "description": "Modern dünya edebiyatının kalıcı yapıtları.",
+    "parentId": null,
+    "image": null,
+    "order": 19
+  },
+  {
+    "id": "cat-roman-modern-klasikler",
+    "name": "Roman",
+    "slug": "roman-modern-klasikler",
+    "description": "Modern Klasikler kategorisindeki roman kitapları.",
+    "parentId": "cat-modern-klasikler",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-oyku-modern-klasikler",
+    "name": "Öykü",
+    "slug": "oyku-modern-klasikler",
+    "description": "Modern Klasikler kategorisindeki öykü kitapları.",
+    "parentId": "cat-modern-klasikler",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-deneme-modern-klasikler",
+    "name": "Deneme",
+    "slug": "deneme-modern-klasikler",
+    "description": "Modern Klasikler kategorisindeki deneme kitapları.",
+    "parentId": "cat-modern-klasikler",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-mektup-modern-klasikler",
+    "name": "Mektup",
+    "slug": "mektup-modern-klasikler",
+    "description": "Modern Klasikler kategorisindeki mektup kitapları.",
+    "parentId": "cat-modern-klasikler",
+    "image": null,
+    "order": 4
+  },
+  {
+    "id": "cat-modern-turk-edebiyati-klasikleri",
+    "name": "Modern Türk Edebiyatı Klasikleri",
+    "slug": "modern-turk-edebiyati-klasikleri",
+    "description": "Cumhuriyet dönemi Türk edebiyatının temel romanları ve öyküleri.",
+    "parentId": null,
+    "image": null,
+    "order": 20
+  },
+  {
+    "id": "cat-roman-modern-turk-edebiyati-klasikleri",
+    "name": "Roman",
+    "slug": "roman-modern-turk-edebiyati-klasikleri",
+    "description": "Modern Türk Edebiyatı Klasikleri kategorisindeki roman kitapları.",
+    "parentId": "cat-modern-turk-edebiyati-klasikleri",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-oyku-modern-turk-edebiyati-klasikleri",
+    "name": "Öykü",
+    "slug": "oyku-modern-turk-edebiyati-klasikleri",
+    "description": "Modern Türk Edebiyatı Klasikleri kategorisindeki öykü kitapları.",
+    "parentId": "cat-modern-turk-edebiyati-klasikleri",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-nehir-soylesi",
+    "name": "Nehir Söyleşi",
+    "slug": "nehir-soylesi",
+    "description": "Yazarlar ve düşünürlerle yapılmış uzun söyleşiler.",
+    "parentId": null,
+    "image": null,
+    "order": 21
+  },
+  {
+    "id": "cat-odullu-kitaplar",
+    "name": "Ödüllü Kitaplar",
+    "slug": "odullu-kitaplar",
+    "description": "Uluslararası ödüllere değer görülmüş yazarların kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 22
+  },
+  {
+    "id": "cat-nobel-odullu-yazarlar",
+    "name": "Nobel Ödüllü Yazarlar",
+    "slug": "nobel-odullu-yazarlar",
+    "description": "Ödüllü Kitaplar kategorisindeki nobel ödüllü yazarlar kitapları.",
+    "parentId": "cat-odullu-kitaplar",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-ozel-dizi",
+    "name": "Özel Dizi",
+    "slug": "ozel-dizi",
+    "description": "Özel tasarımlı albüm ve armağan kitaplar.",
+    "parentId": null,
+    "image": null,
+    "order": 23
+  },
+  {
+    "id": "cat-sanat-sanat-tarihi",
+    "name": "Sanat – Sanat Tarihi",
+    "slug": "sanat-sanat-tarihi",
+    "description": "Sanat tarihi, ressamlar ve sanat akımları.",
+    "parentId": null,
+    "image": null,
+    "order": 24
+  },
+  {
+    "id": "cat-satranc-kitaplari",
+    "name": "Satranç Kitapları",
+    "slug": "satranc-kitaplari",
+    "description": "Her seviyeden oyuncu için satranç eğitimi kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 25
+  },
+  {
+    "id": "cat-siir",
+    "name": "Şiir",
+    "slug": "siir",
+    "description": "Klasik ve modern şiir seçkileri.",
+    "parentId": null,
+    "image": null,
+    "order": 26
+  },
+  {
+    "id": "cat-tarih",
+    "name": "Tarih",
+    "slug": "tarih",
+    "description": "Antik dünyadan günümüze tarih kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 27
+  },
+  {
+    "id": "cat-antik-dunya",
+    "name": "Antik Dünya",
+    "slug": "antik-dunya",
+    "description": "Tarih kategorisindeki antik dünya kitapları.",
+    "parentId": "cat-tarih",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-dunya-tarihi",
+    "name": "Dünya Tarihi",
+    "slug": "dunya-tarihi",
+    "description": "Tarih kategorisindeki dünya tarihi kitapları.",
+    "parentId": "cat-tarih",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-turkiye-tarihi",
+    "name": "Türkiye Tarihi",
+    "slug": "turkiye-tarihi",
+    "description": "Tarih kategorisindeki türkiye tarihi kitapları.",
+    "parentId": "cat-tarih",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-turk-edebiyati",
+    "name": "Türk Edebiyatı",
+    "slug": "turk-edebiyati",
+    "description": "Çağdaş Türk edebiyatından roman, öykü ve şiir.",
+    "parentId": null,
+    "image": null,
+    "order": 28
+  },
+  {
+    "id": "cat-roman-turk-edebiyati",
+    "name": "Roman",
+    "slug": "roman-turk-edebiyati",
+    "description": "Türk Edebiyatı kategorisindeki roman kitapları.",
+    "parentId": "cat-turk-edebiyati",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-turk-edebiyati-klasikleri",
+    "name": "Türk Edebiyatı Klasikleri",
+    "slug": "turk-edebiyati-klasikleri",
+    "description": "Tanzimat’tan bu yana Türk edebiyatının klasik yapıtları.",
+    "parentId": null,
+    "image": null,
+    "order": 29
+  },
+  {
+    "id": "cat-roman-turk-edebiyati-klasikleri",
+    "name": "Roman",
+    "slug": "roman-turk-edebiyati-klasikleri",
+    "description": "Türk Edebiyatı Klasikleri kategorisindeki roman kitapları.",
+    "parentId": "cat-turk-edebiyati-klasikleri",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-hikaye-turk-edebiyati-klasikleri",
+    "name": "Hikâye",
+    "slug": "hikaye-turk-edebiyati-klasikleri",
+    "description": "Türk Edebiyatı Klasikleri kategorisindeki hikâye kitapları.",
+    "parentId": "cat-turk-edebiyati-klasikleri",
+    "image": null,
+    "order": 2
+  },
+  {
+    "id": "cat-tiyatro-turk-edebiyati-klasikleri",
+    "name": "Tiyatro",
+    "slug": "tiyatro-turk-edebiyati-klasikleri",
+    "description": "Türk Edebiyatı Klasikleri kategorisindeki tiyatro kitapları.",
+    "parentId": "cat-turk-edebiyati-klasikleri",
+    "image": null,
+    "order": 3
+  },
+  {
+    "id": "cat-yasam-kulturu",
+    "name": "Yaşam Kültürü",
+    "slug": "yasam-kulturu",
+    "description": "Mutfak, bahçe ve hobi kitapları.",
+    "parentId": null,
+    "image": null,
+    "order": 30
+  },
+  {
+    "id": "cat-hobi",
+    "name": "Hobi",
+    "slug": "hobi",
+    "description": "Yaşam Kültürü kategorisindeki hobi kitapları.",
+    "parentId": "cat-yasam-kulturu",
+    "image": null,
+    "order": 1
+  },
+  {
+    "id": "cat-yemek",
+    "name": "Yemek",
+    "slug": "yemek",
+    "description": "Yaşam Kültürü kategorisindeki yemek kitapları.",
+    "parentId": "cat-yasam-kulturu",
+    "image": null,
+    "order": 2
+  }
+]

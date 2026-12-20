@@ -1,0 +1,542 @@
+[
+  {
+    "id": "aut-001",
+    "name": "Fyodor Mihayloviç Dostoyevski",
+    "slug": "fyodor-mihaylovic-dostoyevski",
+    "biography": "Rus edebiyatının en etkili romancılarından biri. Yapıtlarında vicdan, inanç ve özgürlük sorularını karakterlerinin iç dünyası üzerinden derinlemesine tartışır.",
+    "image": null,
+    "birthYear": 1821,
+    "deathYear": 1881
+  },
+  {
+    "id": "aut-002",
+    "name": "Lev Nikolayeviç Tolstoy",
+    "slug": "lev-nikolayevic-tolstoy",
+    "biography": "Geniş toplumsal panoramaları ve ahlaki sorgulamalarıyla tanınan Rus yazar. Uzun romanlarının yanı sıra kısa öyküleri ve halk anlatılarıyla da okurların ilgisini çeker.",
+    "image": null,
+    "birthYear": 1828,
+    "deathYear": 1910
+  },
+  {
+    "id": "aut-003",
+    "name": "Franz Kafka",
+    "slug": "franz-kafka",
+    "biography": "Prag doğumlu, Almanca yazan modern edebiyatın kurucu isimlerinden. Bürokrasi, yabancılaşma ve suçluluk temalarını kendine özgü, düş benzeri bir anlatımla işler.",
+    "image": null,
+    "birthYear": 1883,
+    "deathYear": 1924
+  },
+  {
+    "id": "aut-004",
+    "name": "Stefan Zweig",
+    "slug": "stefan-zweig",
+    "biography": "Avusturyalı öykü, biyografi ve deneme yazarı. Yoğun duygusal gerilimli novellaları ve Avrupa kültürüne dair tanıklığıyla geniş bir okur kitlesine ulaşmıştır.",
+    "image": null,
+    "birthYear": 1881,
+    "deathYear": 1942
+  },
+  {
+    "id": "aut-005",
+    "name": "Jack London",
+    "slug": "jack-london",
+    "biography": "Maceralı hayatını romanlarına taşıyan Amerikalı yazar. Doğa, hayatta kalma mücadelesi ve toplumsal eşitsizlik yapıtlarının ana eksenleridir.",
+    "image": null,
+    "birthYear": 1876,
+    "deathYear": 1916
+  },
+  {
+    "id": "aut-006",
+    "name": "Victor Hugo",
+    "slug": "victor-hugo",
+    "biography": "Fransız romantizminin öncü şairi, romancısı ve oyun yazarı. Adalet ve insan onuru üzerine yazdıklarıyla toplumsal tartışmalara da yön vermiştir.",
+    "image": null,
+    "birthYear": 1802,
+    "deathYear": 1885
+  },
+  {
+    "id": "aut-007",
+    "name": "Anton Pavloviç Çehov",
+    "slug": "anton-pavlovic-cehov",
+    "biography": "Kısa öykünün ve modern tiyatronun ustası sayılan Rus yazar ve hekim. Gündelik hayatın küçük anlarından büyük insanlık halleri çıkarır.",
+    "image": null,
+    "birthYear": 1860,
+    "deathYear": 1904
+  },
+  {
+    "id": "aut-008",
+    "name": "Nikolay Vasilyeviç Gogol",
+    "slug": "nikolay-vasilyevic-gogol",
+    "biography": "Gerçekçilikle grotesk mizahı buluşturan Rus yazar. Memur dünyasını ve taşra hayatını hicveden yapıtları Rus edebiyatının dönüm noktalarındandır.",
+    "image": null,
+    "birthYear": 1809,
+    "deathYear": 1852
+  },
+  {
+    "id": "aut-009",
+    "name": "İvan Sergeyeviç Turgenyev",
+    "slug": "ivan-sergeyevic-turgenyev",
+    "biography": "Kuşak çatışmalarını ve Rus kırsalını zarif bir üslupla anlatan romancı. Avrupa ile Rus edebiyatı arasında köprü kuran yazarlardandır.",
+    "image": null,
+    "birthYear": 1818,
+    "deathYear": 1883
+  },
+  {
+    "id": "aut-010",
+    "name": "Aleksandr Sergeyeviç Puşkin",
+    "slug": "aleksandr-sergeyevic-puskin",
+    "biography": "Modern Rus edebiyat dilinin kurucusu kabul edilen şair ve yazar. Şiir, öykü ve tarihî romanda kalıcı örnekler bırakmıştır.",
+    "image": null,
+    "birthYear": 1799,
+    "deathYear": 1837
+  },
+  {
+    "id": "aut-011",
+    "name": "Oscar Wilde",
+    "slug": "oscar-wilde",
+    "biography": "İrlandalı oyun yazarı, romancı ve şair. Keskin nükteleri ve estetizm üzerine düşünceleriyle Viktorya dönemi toplumunu eleştirir.",
+    "image": null,
+    "birthYear": 1854,
+    "deathYear": 1900
+  },
+  {
+    "id": "aut-012",
+    "name": "Jules Verne",
+    "slug": "jules-verne",
+    "biography": "Bilimkurgu ve macera edebiyatının öncülerinden Fransız yazar. Yolculuk ve keşif temalı romanları kuşaklar boyunca okunmuştur.",
+    "image": null,
+    "birthYear": 1828,
+    "deathYear": 1905
+  },
+  {
+    "id": "aut-013",
+    "name": "Charles Dickens",
+    "slug": "charles-dickens",
+    "biography": "Viktorya dönemi İngiltere’sinin toplumsal sorunlarını unutulmaz karakterlerle anlatan romancı. Yoksulluk ve çocukluk anlatılarıyla tanınır.",
+    "image": null,
+    "birthYear": 1812,
+    "deathYear": 1870
+  },
+  {
+    "id": "aut-014",
+    "name": "Jane Austen",
+    "slug": "jane-austen",
+    "biography": "İngiliz taşra hayatını ince ironiyle anlatan romancı. Evlilik, sınıf ve bağımsızlık üzerine romanları bugün de güncelliğini korur.",
+    "image": null,
+    "birthYear": 1775,
+    "deathYear": 1817
+  },
+  {
+    "id": "aut-015",
+    "name": "Mark Twain",
+    "slug": "mark-twain",
+    "biography": "Mizahi üslubu ve Mississippi kıyılarındaki çocukluk anlatılarıyla tanınan Amerikalı yazar ve gazeteci.",
+    "image": null,
+    "birthYear": 1835,
+    "deathYear": 1910
+  },
+  {
+    "id": "aut-016",
+    "name": "Virginia Woolf",
+    "slug": "virginia-woolf",
+    "biography": "Bilinç akışı tekniğinin önemli temsilcilerinden İngiliz yazar. Romanları ve denemeleriyle modernist edebiyatı ve kadın yazarlığına dair tartışmaları derinden etkilemiştir.",
+    "image": null,
+    "birthYear": 1882,
+    "deathYear": 1941
+  },
+  {
+    "id": "aut-017",
+    "name": "Homeros",
+    "slug": "homeros",
+    "biography": "Antik Yunan destan geleneğinin en büyük adı olarak anılan ozan. Ona atfedilen iki destan Batı edebiyatının temel metinleri arasındadır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-018",
+    "name": "Platon",
+    "slug": "platon",
+    "biography": "Antik Yunan felsefesinin kurucu düşünürlerinden. Sokrates’i başkahraman yaptığı diyaloglarıyla adalet, bilgi ve erdem sorularını tartışır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-019",
+    "name": "Marcus Aurelius",
+    "slug": "marcus-aurelius",
+    "biography": "Roma imparatoru ve Stoacı filozof. Kendi kendine yazdığı notlar, öz denetim ve görev bilinci üzerine kalıcı bir düşünce kaydı oluşturur.",
+    "image": null,
+    "birthYear": 121,
+    "deathYear": 180
+  },
+  {
+    "id": "aut-020",
+    "name": "Michel de Montaigne",
+    "slug": "michel-de-montaigne",
+    "biography": "Deneme türünün babası sayılan Fransız düşünür. Kendini gözlemleyerek insan doğasına dair özgür ve kişisel bir sorgulama yürütür.",
+    "image": null,
+    "birthYear": 1533,
+    "deathYear": 1592
+  },
+  {
+    "id": "aut-021",
+    "name": "Ömer Seyfettin",
+    "slug": "omer-seyfettin",
+    "biography": "Türk öykücülüğünün öncü adlarından. Sade bir dille yazdığı hikâyeleri okul çağından itibaren kuşaklar boyunca okunmuştur.",
+    "image": null,
+    "birthYear": 1884,
+    "deathYear": 1920
+  },
+  {
+    "id": "aut-022",
+    "name": "Sabahattin Ali",
+    "slug": "sabahattin-ali",
+    "biography": "Cumhuriyet dönemi Türk edebiyatının güçlü roman ve öykü yazarlarından. Bireyin iç dünyasını ve toplumsal adaletsizliği yalın bir dille anlatır.",
+    "image": null,
+    "birthYear": 1907,
+    "deathYear": 1948
+  },
+  {
+    "id": "aut-023",
+    "name": "Namık Kemal",
+    "slug": "namik-kemal",
+    "biography": "Tanzimat edebiyatının önde gelen şair, oyun yazarı ve gazetecisi. Vatan ve hürriyet kavramlarını edebiyatın merkezine taşımıştır.",
+    "image": null,
+    "birthYear": 1840,
+    "deathYear": 1888
+  },
+  {
+    "id": "aut-024",
+    "name": "Mustafa Kemal Atatürk",
+    "slug": "mustafa-kemal-ataturk",
+    "biography": "Türkiye Cumhuriyeti’nin kurucusu. Kaleme aldığı ve derlenen metinleri, Cumhuriyet’in kuruluş dönemine ilişkin birincil kaynaklardır.",
+    "image": null,
+    "birthYear": 1881,
+    "deathYear": 1938
+  },
+  {
+    "id": "aut-025",
+    "name": "Niccolò Machiavelli",
+    "slug": "niccolo-machiavelli",
+    "biography": "Floransalı devlet adamı ve siyaset düşünürü. Siyasal gücün doğasına dair gerçekçi çözümlemeleri modern siyaset biliminin başlangıcı sayılır.",
+    "image": null,
+    "birthYear": 1469,
+    "deathYear": 1527
+  },
+  {
+    "id": "aut-026",
+    "name": "Miguel de Cervantes",
+    "slug": "miguel-de-cervantes",
+    "biography": "İspanyol romancı, şair ve oyun yazarı. Şövalye romanlarını tiye aldığı yapıtı modern romanın ilk örneklerinden kabul edilir.",
+    "image": null,
+    "birthYear": 1547,
+    "deathYear": 1616
+  },
+  {
+    "id": "aut-027",
+    "name": "Johann Wolfgang von Goethe",
+    "slug": "johann-wolfgang-von-goethe",
+    "biography": "Alman edebiyatının çok yönlü dehası; şair, oyun yazarı, romancı ve doğa bilimci. Romantizm ve klasisizm arasında köprü kurmuştur.",
+    "image": null,
+    "birthYear": 1749,
+    "deathYear": 1832
+  },
+  {
+    "id": "aut-028",
+    "name": "Edgar Allan Poe",
+    "slug": "edgar-allan-poe",
+    "biography": "Gotik öykünün ve polisiye anlatının öncüsü Amerikalı yazar ve şair. Gerilim ve atmosfer kurmadaki ustalığıyla tanınır.",
+    "image": null,
+    "birthYear": 1809,
+    "deathYear": 1849
+  },
+  {
+    "id": "aut-029",
+    "name": "Hans Christian Andersen",
+    "slug": "hans-christian-andersen",
+    "biography": "Danimarkalı masal yazarı. Hüzün ile umudu birleştiren masalları dünyanın pek çok diline çevrilmiştir.",
+    "image": null,
+    "birthYear": 1805,
+    "deathYear": 1875
+  },
+  {
+    "id": "aut-030",
+    "name": "Lewis Carroll",
+    "slug": "lewis-carroll",
+    "biography": "Matematikçi kimliğini oyunbaz bir edebiyatla birleştiren İngiliz yazar. Mantık oyunları ve sözcük şakalarıyla dolu kitapları çocuklar kadar yetişkinleri de büyüler.",
+    "image": null,
+    "birthYear": 1832,
+    "deathYear": 1898
+  },
+  {
+    "id": "aut-031",
+    "name": "Charles Darwin",
+    "slug": "charles-darwin",
+    "biography": "Doğal seçilim yoluyla evrim kuramını geliştiren İngiliz doğa bilimci. Gözlemlerine dayanan yapıtları biyoloji biliminin temelini oluşturur.",
+    "image": null,
+    "birthYear": 1809,
+    "deathYear": 1882
+  },
+  {
+    "id": "aut-032",
+    "name": "H. G. Wells",
+    "slug": "h-g-wells",
+    "biography": "Bilimkurgu türünün kurucularından İngiliz yazar. Zaman yolculuğu ve görünmezlik gibi fikirleri toplumsal eleştiriyle birleştirir.",
+    "image": null,
+    "birthYear": 1866,
+    "deathYear": 1946
+  },
+  {
+    "id": "aut-033",
+    "name": "Ahmet Mithat Efendi",
+    "slug": "ahmet-mithat-efendi",
+    "biography": "Tanzimat döneminin üretken romancısı ve gazetecisi. Okuru eğitmeyi amaçlayan anlatılarıyla Türk romanının gelişiminde önemli rol oynamıştır.",
+    "image": null,
+    "birthYear": 1844,
+    "deathYear": 1912
+  },
+  {
+    "id": "aut-034",
+    "name": "Recaizade Mahmut Ekrem",
+    "slug": "recaizade-mahmut-ekrem",
+    "biography": "Tanzimat edebiyatının şair ve romancısı. Batılılaşma tartışmalarını mizahi bir dille işlediği romanıyla tanınır.",
+    "image": null,
+    "birthYear": 1847,
+    "deathYear": 1914
+  },
+  {
+    "id": "aut-035",
+    "name": "Carlo Collodi",
+    "slug": "carlo-collodi",
+    "biography": "İtalyan gazeteci ve çocuk edebiyatı yazarı. Tahta bir kuklanın serüvenlerini anlattığı kitabıyla dünya klasikleri arasına girmiştir.",
+    "image": null,
+    "birthYear": 1826,
+    "deathYear": 1890
+  },
+  {
+    "id": "aut-036",
+    "name": "Johanna Spyri",
+    "slug": "johanna-spyri",
+    "biography": "İsviçreli çocuk kitapları yazarı. Alp dağlarındaki yaşamı sıcak bir dille anlatan romanıyla tanınır.",
+    "image": null,
+    "birthYear": 1827,
+    "deathYear": 1901
+  },
+  {
+    "id": "aut-037",
+    "name": "Frances Hodgson Burnett",
+    "slug": "frances-hodgson-burnett",
+    "biography": "İngiliz-Amerikalı romancı ve oyun yazarı. Çocukların iç dünyasını ve iyileşmeyi konu alan romanlarıyla bilinir.",
+    "image": null,
+    "birthYear": 1849,
+    "deathYear": 1924
+  },
+  {
+    "id": "aut-038",
+    "name": "L. Frank Baum",
+    "slug": "l-frank-baum",
+    "biography": "Amerikalı çocuk kitapları yazarı. Yarattığı büyülü ülke, Amerikan çocuk edebiyatının en sevilen dünyalarından biridir.",
+    "image": null,
+    "birthYear": 1856,
+    "deathYear": 1919
+  },
+  {
+    "id": "aut-039",
+    "name": "Grimm Kardeşler",
+    "slug": "grimm-kardesler",
+    "biography": "Halk masallarını derleyip yazıya geçiren Alman dilbilimci kardeşler Jacob ve Wilhelm Grimm. Derlemeleri masal geleneğinin temel kaynaklarındandır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-040",
+    "name": "Ezop",
+    "slug": "ezop",
+    "biography": "Antik Yunan’da yaşadığı kabul edilen fabl anlatıcısı. Hayvanlar üzerinden ders veren kısa öyküleri yüzyıllardır anlatılmaktadır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-041",
+    "name": "José Raúl Capablanca",
+    "slug": "jose-raul-capablanca",
+    "biography": "Kübalı dünya satranç şampiyonu. Sade ve berrak oyun anlayışını aktardığı eğitim kitaplarıyla satranççıların temel başvuru kaynaklarından birini yazmıştır.",
+    "image": null,
+    "birthYear": 1888,
+    "deathYear": 1942
+  },
+  {
+    "id": "aut-042",
+    "name": "Sun Tzu",
+    "slug": "sun-tzu",
+    "biography": "Antik Çin’in strateji düşünürü. Ona atfedilen kısa metin, strateji ve liderlik alanında bugün de yeniden yorumlanmaktadır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-043",
+    "name": "Adam Smith",
+    "slug": "adam-smith",
+    "biography": "İskoç ahlak felsefecisi ve iktisatçı. İş bölümü ve piyasa üzerine çözümlemeleriyle klasik iktisadın kurucusu sayılır.",
+    "image": null,
+    "birthYear": 1723,
+    "deathYear": 1790
+  },
+  {
+    "id": "aut-044",
+    "name": "İbn Haldun",
+    "slug": "ibn-haldun",
+    "biography": "Kuzey Afrikalı tarihçi ve düşünür. Toplumların yükseliş ve çöküşünü açıklamaya çalışan yaklaşımıyla tarih felsefesinin öncülerindendir.",
+    "image": null,
+    "birthYear": 1332,
+    "deathYear": 1406
+  },
+  {
+    "id": "aut-045",
+    "name": "René Descartes",
+    "slug": "rene-descartes",
+    "biography": "Fransız filozof ve matematikçi. Yöntemli şüphe anlayışıyla modern felsefenin başlangıç noktalarından birini oluşturur.",
+    "image": null,
+    "birthYear": 1596,
+    "deathYear": 1650
+  },
+  {
+    "id": "aut-046",
+    "name": "Friedrich Nietzsche",
+    "slug": "friedrich-nietzsche",
+    "biography": "Alman filozof ve filolog. Ahlak, değerler ve kültür üzerine radikal sorgulamalarıyla 20. yüzyıl düşüncesini derinden etkilemiştir.",
+    "image": null,
+    "birthYear": 1844,
+    "deathYear": 1900
+  },
+  {
+    "id": "aut-047",
+    "name": "Yunus Emre",
+    "slug": "yunus-emre",
+    "biography": "Anadolu’da Türkçe tasavvuf şiirinin en büyük temsilcisi. Sade ve içten dizeleri yüzyıllardır dilden dile dolaşır.",
+    "image": null,
+    "birthYear": null,
+    "deathYear": null
+  },
+  {
+    "id": "aut-048",
+    "name": "Rabindranath Tagore",
+    "slug": "rabindranath-tagore",
+    "biography": "Hint şair, yazar ve besteci. Nobel Edebiyat Ödülü’nü alan ilk Avrupalı olmayan yazardır.",
+    "image": null,
+    "birthYear": 1861,
+    "deathYear": 1941
+  },
+  {
+    "id": "aut-049",
+    "name": "Defne Yalın",
+    "slug": "defne-yalin",
+    "biography": "Okul öncesi dönem için resimli ve etkinlikli kitaplar hazırlayan yazar. Kitaplarında oyun yoluyla öğrenmeyi öne çıkarır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1984,
+    "deathYear": null
+  },
+  {
+    "id": "aut-050",
+    "name": "Ozan Ateş",
+    "slug": "ozan-ates",
+    "biography": "Çizer ve çocuk kitapları yazarı. Hareketli ve sesli kitap tasarımları ile çizgi anlatıları üzerine çalışır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1979,
+    "deathYear": null
+  },
+  {
+    "id": "aut-051",
+    "name": "Leyla Sözen",
+    "slug": "leyla-sozen",
+    "biography": "Kültür tarihçisi. Gündelik yaşam tarihi ve Osmanlı kent kültürü üzerine popüler tarih kitapları yazar. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1968,
+    "deathYear": null
+  },
+  {
+    "id": "aut-052",
+    "name": "Selim Aksoy",
+    "slug": "selim-aksoy",
+    "biography": "Sanat tarihçisi ve editör. Sanat ve kültür tarihini geniş okur kitlesine anlatan kılavuz kitaplar hazırlar. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1972,
+    "deathYear": null
+  },
+  {
+    "id": "aut-053",
+    "name": "Hülya Tan",
+    "slug": "hulya-tan",
+    "biography": "Yemek yazarı ve bahçe tutkunu. Mevsimsel mutfak ve kentte bahçecilik üzerine kitapları vardır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1975,
+    "deathYear": null
+  },
+  {
+    "id": "aut-054",
+    "name": "Emre Taşkın",
+    "slug": "emre-taskin",
+    "biography": "Satranç antrenörü. Kulüp oyuncuları için hazırladığı taktik çalışma kitaplarıyla tanınır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1981,
+    "deathYear": null
+  },
+  {
+    "id": "aut-055",
+    "name": "Ece Sarıgül",
+    "slug": "ece-sarigul",
+    "biography": "Roman ve öykü yazarı. Kıyı kasabalarında geçen, aile ve bellek temalı anlatılar kaleme alır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1986,
+    "deathYear": null
+  },
+  {
+    "id": "aut-056",
+    "name": "Lena Marsh",
+    "slug": "lena-marsh",
+    "biography": "Çağdaş roman yazarı. Göç, kent ve aidiyet üzerine yazdığı romanları pek çok dile çevrilmiştir. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1977,
+    "deathYear": null
+  },
+  {
+    "id": "aut-057",
+    "name": "Tomas Lind",
+    "slug": "tomas-lind",
+    "biography": "Genç yetişkinler için macera romanları yazan yazar. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1983,
+    "deathYear": null
+  },
+  {
+    "id": "aut-058",
+    "name": "Kaan Erdem",
+    "slug": "kaan-erdem",
+    "biography": "Yönetim danışmanı ve yazar. Ekip yönetimi ve dijital dönüşüm üzerine kitaplar yazar. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1970,
+    "deathYear": null
+  },
+  {
+    "id": "aut-059",
+    "name": "Selin Akın",
+    "slug": "selin-akin",
+    "biography": "Bilim gazetecisi ve biyografi yazarı. Bilim insanlarının hayatlarını genç okurlar için anlatır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1980,
+    "deathYear": null
+  },
+  {
+    "id": "aut-060",
+    "name": "Deniz Aksoy",
+    "slug": "deniz-aksoy",
+    "biography": "Edebiyat editörü ve söyleşi yazarı. Yazarlarla yaptığı uzun söyleşileri kitaplaştırır. (Kurgusal örnek yazar)",
+    "image": null,
+    "birthYear": 1976,
+    "deathYear": null
+  }
+]

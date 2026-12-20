@@ -1,0 +1,54 @@
+{
+  "month": "Aralık 2026",
+  "intro": "Kitapçılarımız aralık ayının yetişkin ve çocuk kitaplarını okuyarak favorilerini seçti. Her ay yeni çıkan kitaplarımızı kitapçılarımızın seçimleriyle dikkatinize sunuyoruz.",
+  "picks": [
+    {
+      "id": "pick-y1",
+      "bookId": "bk-004",
+      "group": "yetiskin",
+      "rank": 1,
+      "note": "Kısa ama iz bırakan bir okuma; bir oturuşta bitirip günlerce üzerine düşündüm.",
+      "bookstore": "Kadıköy Kitabevi"
+    },
+    {
+      "id": "pick-y2",
+      "bookId": "bk-011",
+      "group": "yetiskin",
+      "rank": 2,
+      "note": "Karakterleri o kadar canlı ki sayfaları çevirirken yanlarında yürüyormuş gibi hissediyorsunuz.",
+      "bookstore": "Beyoğlu Kitabevi"
+    },
+    {
+      "id": "pick-y3",
+      "bookId": "bk-018",
+      "group": "yetiskin",
+      "rank": 3,
+      "note": "Kitapçıya gelen okurlara en çok önerdiğim kitap oldu bu ay; herkes farklı bir yerinden yakalanıyor.",
+      "bookstore": "Ankara Kızılay Kitabevi"
+    },
+    {
+      "id": "pick-c1",
+      "bookId": "bk-067",
+      "group": "cocuk",
+      "rank": 1,
+      "note": "Çocuklarla birlikte sesli okumak için birebir; her sayfada yeni bir soru doğuyor.",
+      "bookstore": "İzmir Alsancak Kitabevi"
+    },
+    {
+      "id": "pick-c2",
+      "bookId": "bk-070",
+      "group": "cocuk",
+      "rank": 2,
+      "note": "Resimleri ve dili birbirini çok güzel tamamlıyor; okul öncesi okurlar için harika bir başlangıç.",
+      "bookstore": "Bursa Kitabevi"
+    },
+    {
+      "id": "pick-c3",
+      "bookId": "bk-073",
+      "group": "cocuk",
+      "rank": 3,
+      "note": "Merak duygusunu besleyen, okuduktan sonra keşfe çıkma isteği uyandıran bir kitap.",
+      "bookstore": "Eskişehir Kitabevi"
+    }
+  ]
+}

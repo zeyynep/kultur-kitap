@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bn-1",
+    "title": "Sıradaki",
+    "subtitle": "kitabı seçmenize yardımcı olalım",
+    "text": "Tarihten edebiyata, klasiklerden çağdaş eserlere uzanan geniş yelpazemizle kütüphanenize değer katacak kitaplar sizi bekliyor!",
+    "link": "/kitaplar",
+    "theme": "navy",
+    "active": true,
+    "order": 1
+  },
+  {
+    "id": "bn-2",
+    "title": "Yeni Çıkanlar",
+    "subtitle": "Aralık ayının yeni kitapları",
+    "text": "Edebiyattan bilime, bu ay raflara gelen kitapların tamamını keşfedin.",
+    "link": "/yeni-cikanlar",
+    "theme": "teal",
+    "active": true,
+    "order": 2
+  },
+  {
+    "id": "bn-3",
+    "title": "Sert Kapak",
+    "subtitle": "ve ciltli baskılar",
+    "text": "Kütüphanenizin en özel köşesi için dayanıklı, özenli baskılar.",
+    "link": "/kitaplar?sort=price-desc",
+    "theme": "wine",
+    "active": true,
+    "order": 3
+  },
+  {
+    "id": "bn-4",
+    "title": "Klasikler",
+    "subtitle": "dünya edebiyatının temel yapıtları",
+    "text": "Hasan Âli Yücel Klasikleri dizisinden yüzlerce eser, titiz çevirilerle.",
+    "link": "/kategori/hasan-ali-yucel-klasikleri",
+    "theme": "sand",
+    "active": true,
+    "order": 4
+  },
+  {
+    "id": "bn-5",
+    "title": "Çocuk Kitapları",
+    "subtitle": "okuma serüveni burada başlar",
+    "text": "Hareketli, sesli ve resimli kitaplarla okul öncesinden okul çağına.",
+    "link": "/kategori/cocuk-okul-oncesi",
+    "theme": "orange",
+    "active": true,
+    "order": 5
+  },
+  {
+    "id": "bn-6",
+    "title": "Kitap Setleri",
+    "subtitle": "birlikte okumanın keyfi",
+    "text": "Kutulu setlerle hem kendinize hem sevdiklerinize armağan.",
+    "link": "/kategori/kitap-setleri",
+    "theme": "plum",
+    "active": true,
+    "order": 6
+  },
+  {
+    "id": "bn-7",
+    "title": "Kitapçılarımız",
+    "subtitle": "bu ay ne öneriyor?",
+    "text": "Kitapçılarımızın ayın kitapları arasından yaptığı seçkiye göz atın.",
+    "link": "/kitapcilarimiz-oneriyor",
+    "theme": "forest",
+    "active": true,
+    "order": 7
+  },
+  {
+    "id": "bn-8",
+    "title": "Okuma Listesi",
+    "subtitle": "en çok eklenen kitaplar",
+    "text": "Okurlarımızın okuma listelerine en çok eklediği kitapları keşfedin.",
+    "link": "/okuma-listesinin-favorileri",
+    "theme": "sky",
+    "active": true,
+    "order": 8
+  }
+]

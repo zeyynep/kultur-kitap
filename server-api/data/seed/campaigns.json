@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cp-1",
+    "title": "Okuma listenizin favori",
+    "highlight": "Kitapları",
+    "text": "Beğenilen ve çok okunan kitapları keşfedin.",
+    "buttonText": "Keşfet",
+    "link": "/okuma-listesinin-favorileri",
+    "theme": "mint",
+    "active": true
+  },
+  {
+    "id": "cp-2",
+    "title": "Keşfedilmeyi bekleyen",
+    "highlight": "Kitaplar",
+    "text": "Yeni yazarlar, yeni dünyalar sizi bekliyor.",
+    "buttonText": "Keşfet",
+    "link": "/kitaplar?sort=date-asc",
+    "theme": "peach",
+    "active": true
+  },
+  {
+    "id": "cp-3",
+    "title": "En çok incelenen",
+    "highlight": "50 Kitap",
+    "text": "Okurların en çok merak ettiği kitaplar burada!",
+    "buttonText": "İncele",
+    "link": "/kitaplar?sort=bestseller",
+    "theme": "ice",
+    "active": true
+  },
+  {
+    "id": "cp-4",
+    "title": "100 TL ve altı indirimli",
+    "highlight": "Kitaplarımız",
+    "text": "Uygun fiyatlı kitaplarla okumanın keyfini çıkarın.",
+    "buttonText": "Alışverişe Başla",
+    "link": "/kitaplar?maxPrice=100&sort=price-asc",
+    "theme": "rose",
+    "active": true
+  }
+]

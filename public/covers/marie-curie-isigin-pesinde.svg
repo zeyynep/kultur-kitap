@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#1f6f9f"/>
+<rect x="20" y="213" width="24" height="97" fill="#fbe9d0" opacity="0.9"/><rect x="56" y="226" width="24" height="84" fill="#f0c27b" opacity="0.9"/><rect x="92" y="233" width="24" height="77" fill="#fbe9d0" opacity="0.9"/><rect x="128" y="211" width="24" height="99" fill="#f0c27b" opacity="0.9"/><rect x="164" y="225" width="24" height="85" fill="#fbe9d0" opacity="0.9"/><rect x="200" y="232" width="24" height="78" fill="#f0c27b" opacity="0.9"/>
+<rect width="250" height="22" fill="#ffffff"/><text x="12" y="15" font-size="8" fill="#333" letter-spacing="0.8" font-family="Arial,sans-serif">BİLİM DİZİSİ - 29</text>
+<text x="14" y="48" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">SELİN AKIN</text>
+<text x="14" y="80" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">MARİE CURİE:</text><text x="14" y="105.3" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">IŞIĞIN</text><text x="14" y="130.6" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">PEŞİNDE</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

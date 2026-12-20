@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#6b4226"/>
+<path d="M0 330 Q60 257 125 300 T250 267 L250 400 L0 400Z" fill="#d4a373"/><path d="M0 360 Q80 320 150 350 T250 330 L250 400 L0 400Z" fill="#fefae0" opacity="0.6"/><circle cx="183" cy="200" r="22" fill="#fefae0"/>
+
+<text x="14" y="36" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">HÜLYA TAN</text>
+<text x="14" y="70" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">BALKONDA</text><text x="14" y="95.3" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">BAHÇECİLİK</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

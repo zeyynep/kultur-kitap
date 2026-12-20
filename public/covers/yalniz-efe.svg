@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#7a2e2e"/>
+<rect x="14" y="14" width="222" height="372" fill="none" stroke="#e2c27a" stroke-width="1.5"/>
+<text x="125" y="44" text-anchor="middle" font-size="8" fill="#e2c27a" letter-spacing="1.5" font-family="Arial,sans-serif">TÜRK EDEBİYATI KLASİKLERİ DİZİSİ - 17</text>
+<circle cx="125" cy="150" r="58" fill="none" stroke="#e2c27a" stroke-width="1"/>
+<path d="M85 150 Q125 121 165 150 Q125 179 85 150Z" fill="#e2c27a" opacity="0.85"/>
+<text x="125" y="248" font-size="13" text-anchor="middle" fill="#f6e7c8" font-family="Georgia,serif" font-style="italic">Ömer Seyfettin</text>
+<text x="125" y="290" font-size="20" text-anchor="middle" fill="#ffffff" font-family="Georgia,serif" font-weight="700">Yalnız Efe</text>
+<g transform="translate(125 364)"><circle r="11" fill="none" stroke="#e2c27a" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#e2c27a" font-family="Georgia,serif">KK</text></g>
+</svg>

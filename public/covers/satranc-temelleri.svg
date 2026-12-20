@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#283618"/>
+<rect x="20" y="143" width="24" height="167" fill="#fefae0" opacity="0.9"/><rect x="56" y="166" width="24" height="144" fill="#dda15e" opacity="0.9"/><rect x="92" y="153" width="24" height="157" fill="#fefae0" opacity="0.9"/><rect x="128" y="171" width="24" height="139" fill="#dda15e" opacity="0.9"/><rect x="164" y="180" width="24" height="130" fill="#fefae0" opacity="0.9"/><rect x="200" y="185" width="24" height="125" fill="#dda15e" opacity="0.9"/>
+
+<text x="14" y="36" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">JOSÉ RAÚL CAPABLANCA</text>
+<text x="14" y="70" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">SATRANÇ</text><text x="14" y="95.3" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">TEMELLERİ</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

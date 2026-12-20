@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#7a2e3a"/>
+<rect x="20" y="147" width="24" height="163" fill="#fbe9d0" opacity="0.9"/><rect x="56" y="168" width="24" height="142" fill="#f0c27b" opacity="0.9"/><rect x="92" y="179" width="24" height="131" fill="#fbe9d0" opacity="0.9"/><rect x="128" y="184" width="24" height="126" fill="#f0c27b" opacity="0.9"/><rect x="164" y="187" width="24" height="123" fill="#fbe9d0" opacity="0.9"/><rect x="200" y="163" width="24" height="147" fill="#f0c27b" opacity="0.9"/>
+
+<text x="14" y="36" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">FRİEDRİCH NİETZSCHE</text>
+<text x="14" y="70" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">AHLAKIN</text><text x="14" y="95.3" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">SOYKÜTÜĞÜ</text><text x="14" y="120.6" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">ÜSTÜNE</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#283618"/>
+<rect x="20" y="159" width="24" height="151" fill="#fefae0" opacity="0.9"/><rect x="56" y="174" width="24" height="136" fill="#dda15e" opacity="0.9"/><rect x="92" y="182" width="24" height="128" fill="#fefae0" opacity="0.9"/><rect x="128" y="161" width="24" height="149" fill="#dda15e" opacity="0.9"/><rect x="164" y="150" width="24" height="160" fill="#fefae0" opacity="0.9"/><rect x="200" y="145" width="24" height="165" fill="#dda15e" opacity="0.9"/>
+
+<text x="14" y="36" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">ADAM SMİTH</text>
+<text x="14" y="70" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">ULUSLARIN</text><text x="14" y="95.3" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">ZENGİNLİĞİ</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

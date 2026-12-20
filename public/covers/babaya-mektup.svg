@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 400" width="250" height="400">
+<rect width="250" height="400" fill="#264653"/>
+<circle cx="125" cy="260" r="90" fill="none" stroke="#e9f5f2" stroke-width="7"/><circle cx="125" cy="260" r="74" fill="none" stroke="#2a9d8f" stroke-width="7"/><circle cx="125" cy="260" r="58" fill="none" stroke="#e9f5f2" stroke-width="7"/><circle cx="125" cy="260" r="42" fill="none" stroke="#2a9d8f" stroke-width="7"/><circle cx="125" cy="260" r="26" fill="none" stroke="#e9f5f2" stroke-width="7"/>
+<rect width="250" height="22" fill="#ffffff"/><text x="12" y="15" font-size="8" fill="#333" letter-spacing="0.8" font-family="Arial,sans-serif">MODERN KLASİKLER DİZİSİ - 36</text>
+<text x="14" y="48" font-size="12" fill="#ffffff" font-family="Arial,sans-serif" letter-spacing="0.5">FRANZ KAFKA</text>
+<text x="14" y="80" font-size="22" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700">BABAYA MEKTUP</text>
+<g transform="translate(28 372)"><circle r="11" fill="none" stroke="#ffffff" stroke-width="1.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff" font-family="Georgia,serif">KK</text></g>
+</svg>

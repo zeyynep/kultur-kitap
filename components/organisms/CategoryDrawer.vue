@@ -64,4 +64,9 @@ watch(() => route.fullPath, () => ui.toggleDrawer(false))
 .drawer__quick a:hover { background: var(--navy-700); color: #fff; }
 .drawer__list { padding: 10px 10px 0; margin: 0; }
 .drawer__blog { list-style: none; padding: 6px 0; font-size: 12.5px; }
+/* Masaüstünde hızlı bağlantılar header'da olduğu için referanstaki gibi yalnızca kategori listesi gösterilir */
+@media (min-width: 1200px) {
+  .drawer__quick { display: none; }
+  .drawer__list { padding-top: 22px; }
+}
 </style>

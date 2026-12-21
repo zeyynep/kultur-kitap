@@ -5,7 +5,7 @@ import { chromium } from 'playwright-core'
 const BASE = process.env.BASE || 'http://localhost:3000'
 const width = Number(process.argv[2] || 1280)
 const pages = [
-  '/', '/kitabevleri', '/kitaplar', '/kitaplar?sort=price-asc&page=2', '/kategori/modern-klasikler', '/kategori/modern-klasikler?view=haftalik',
+  '/', '/kitabevleri', '/kitabevleri/bursa-osmangazi', '/yazarlar?harf=S', '/yeni-cikanlar?grup=kurgu', '/kitaplar', '/kitaplar?sort=price-asc&page=2', '/kategori/modern-klasikler', '/kategori/modern-klasikler?view=haftalik',
   '/kategori/modern-klasikler/roman-modern-klasikler', '/kitap/suc-ve-ceza', '/kitap/martin-eden', '/yazarlar', '/yazar/franz-kafka',
   '/yazar/ayse-demirel', '/diziler', '/dizi/modern-klasikler-dizisi', '/arama?q=suc%20ve%20ceza', '/arama?q=xyzxyz', '/cok-satanlar',
   '/cok-satanlar?view=yillik&kategori=modern-klasikler', '/yeni-cikanlar', '/tekrar-baskilar', '/kitapcilarimiz-oneriyor',

@@ -22,5 +22,6 @@ defineProps<{ title: string; breadcrumb: BreadcrumbItem[]; description?: string;
 .lh__tools { display: flex; align-items: stretch; gap: 0; }
 .lh__desc { color: #555; font-size: 13.5px; margin: 0 0 20px; }
 .lh__count { color: var(--muted); }
+@media (min-width: 1200px) { .lh__title { font-size: 25px; margin: 8px 0 0; } .lh__row { margin-bottom: 44px; } }
 @media (max-width: 760px) { .lh__tools { width: 100%; } }
 </style>

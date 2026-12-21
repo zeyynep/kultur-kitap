@@ -50,6 +50,22 @@ function go(i: number) {
 .fs__dots { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 18px 0 30px; background: repeating-radial-gradient(circle at 50% -260px, #fff 0 22px, #f1f1f1 22px 44px); }
 .fs__dot { width: 11px; height: 11px; border-radius: 50%; border: 2px solid #8fa3c8; background: #8fa3c8; padding: 0; }
 .fs__dot.is-active { width: 19px; height: 19px; background: #fff; border-color: var(--navy-700); }
+@media (min-width: 1200px) {
+  .fs { margin: 106px 0 0; padding-bottom: 56px; }
+  .fs__heading { font-size: 22px; margin-bottom: 20px; line-height: 26px; }
+  .fs__stage { display: block; height: 572px; padding: 0; background: repeating-radial-gradient(circle at 50% 62%, #fff 0, #f5f5f5 11px, #fff 22px); }
+  .fs__arrow { position: absolute; top: 242px; width: 44px; height: 44px; background: #8f9fca; }
+  .fs__arrow:first-child { left: 5%; }
+  .fs__arrow:last-child { right: 5.5%; }
+  .fs__content { display: block; position: absolute; inset: 0; max-width: none; padding: 0; }
+  .fs__text { position: absolute; left: 11.9%; top: 181px; width: 62%; padding: 0; }
+  .fs__title { font-size: 40px; font-weight: 600; line-height: 48px; }
+  .fs__author { display: block; margin: 0 0 32px; font-size: 16px; line-height: 22px; }
+  .fs__excerpt { font-size: 14.3px; line-height: 21px; margin-bottom: 13px; }
+  .fs__cover { position: absolute; left: 73%; top: 117px; width: 206px; display: block; }
+  .fs__text :deep(a.btn), .fs__text :deep(.btn) { height: 39px; padding: 0 27px; font-size: 15px; border-radius: 5px; }
+  .fs__dots { position: relative; margin: -96px 0 0; height: 40px; padding: 0; background: transparent; z-index: 2; }
+}
 @media (max-width: 760px) {
   .fs__stage { padding: 24px 8px 0; gap: 8px; }
   .fs__content { grid-template-columns: 1fr; text-align: center; gap: 16px; }

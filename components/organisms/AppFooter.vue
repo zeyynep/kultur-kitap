@@ -41,7 +41,7 @@ const year = new Date().getFullYear()
 
 <template>
   <footer class="ftr">
-    <svg class="ftr__notch" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 L0 20 L500 80 L1000 0 L1000 80Z" /></svg>
+    <svg class="ftr__notch" viewBox="0 0 1000 98" preserveAspectRatio="none" aria-hidden="true"><path d="M0 98 L0 0 L500 98 L1000 0 L1000 98Z" /></svg>
     <div class="ftr__inner">
       <section class="ftr__col ftr__contact">
         <h2 class="ftr__h">BİZE ULAŞIN</h2>
@@ -146,6 +146,26 @@ const year = new Date().getFullYear()
 .ftr__err { color: #ffd0c4; font-size: 12px; margin: 6px 0 0; }
 .ftr__bottom { border-top: 1px solid rgb(255 255 255 / 25%); margin: 0 max(16px, 2%); padding: 12px 0.5% 18px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
 .ftr__edu { opacity: 0.75; font-size: 11px; }
+@media (min-width: 1200px) {
+  .ftr { background: var(--navy-band); margin-top: 98px; padding-top: 0; }
+  .ftr__notch { top: -97px; height: 98px; fill: var(--navy-band); }
+  .ftr__inner { padding: 21px 2.5% 20px; grid-template-columns: 341px 183px 300px 86px 228px 1fr; gap: 0; }
+  .ftr__inner > :nth-child(1) { grid-column: 1; }
+  .ftr__inner > :nth-child(2) { grid-column: 2; }
+  .ftr__inner > :nth-child(3) { grid-column: 3; }
+  .ftr__inner > :nth-child(4) { grid-column: 5; }
+  .ftr__inner > :nth-child(5) { grid-column: 6; }
+  .ftr__h { color: #b9c4e0; margin-bottom: 12px; letter-spacing: 0; line-height: 25px; }
+  .ftr__h--c { margin: 18px 0 14px; }
+  .ftr__center { margin-top: -9px; }
+  .ftr__contact p { line-height: 1.32; }
+  .ftr__ssl { max-width: 230px; }
+  .ftr__contact .ftr__ssl strong { color: var(--orange-400); }
+  .ftr__col li { margin-bottom: 10px; font-size: 12px; line-height: 17px; color: #c9d2e8; }
+  .ftr__contact p { color: #c9d2e8; }
+  .ftr__contact strong, .ftr__contact b { color: #dfe5f4; }
+  .ftr__small { color: #c9d2e8; }
+}
 @media (max-width: 900px) {
   .ftr__inner { grid-template-columns: 1fr 1fr; }
   .ftr__center { grid-column: 1 / -1; order: -1; }

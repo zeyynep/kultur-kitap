@@ -21,7 +21,7 @@ const open = ref(false)
 
 <style scoped>
 .cm { width: 100%; }
-.cm__title { margin-bottom: 18px; }
+.cm__title { margin-bottom: 24px; }
 .cm__toggle { width: 100%; border: 0; background: var(--navy-700); color: #fff; font-size: 18px; font-weight: 400; padding: 8px 0 10px; border-radius: 6px 6px 0 0; position: relative; cursor: default; }
 .cm__toggle::after { content: ''; position: absolute; left: 50%; bottom: -10px; transform: translateX(-50%); border-left: 46px solid transparent; border-right: 46px solid transparent; border-top: 10px solid var(--navy-700); }
 .cm__chev { display: none; }

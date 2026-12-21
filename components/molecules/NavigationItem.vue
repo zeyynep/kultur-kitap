@@ -44,7 +44,7 @@ const panelId = `cat-${props.category.id}`
 <style scoped>
 .nav-item { list-style: none; }
 .nav-item__row { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-height: 32px; }
-.nav-item__link { font-size: 12.5px; color: #333; padding: 6px 0; flex: 1; }
+.nav-item__link { font-size: 12px; color: #333; padding: 6px 0; flex: 1; }
 .nav-item__link:hover, .is-active > .nav-item__row .nav-item__link { color: var(--navy-700); font-weight: 700; }
 .nav-item__toggle { width: 32px; height: 28px; border: 1px solid #cfd3dc; background: #fff; border-radius: 3px; color: #555; display: grid; place-items: center; }
 .nav-item__toggle:hover { border-color: var(--navy-700); color: var(--navy-700); }

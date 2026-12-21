@@ -39,7 +39,8 @@ useHead({
 <style scoped>
 .bc ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 8px; padding: 0; font-size: 11px; color: #222; }
 .bc li { display: inline-flex; align-items: center; gap: 6px; }
-.bc a, .bc span[aria-current] { background: #ececec; padding: 3px 8px; border-radius: 3px; }
+.bc a, .bc span[aria-current] { background: #e8e8e8; padding: 2px 9px; border-radius: 4px; }
+.bc a { font-weight: 300; }
 .bc span[aria-current] { background: transparent; padding-left: 0; }
 .bc__home { display: inline-flex; align-items: center; gap: 4px; color: #555; }
 .bc a:hover { background: var(--navy-100); }

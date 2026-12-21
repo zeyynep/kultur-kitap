@@ -23,7 +23,7 @@ const parts = computed(() => splitPrice(props.value))
 .price__cur { margin-left: 5px; }
 .price--sm .price__whole { font-size: 16px; }
 .price--sm .price__cents, .price--sm .price__cur { font-size: 11px; }
-.price--md .price__whole { font-size: 21px; }
+.price--md .price__whole { font-size: 20px; }
 .price--md .price__cents, .price--md .price__cur { font-size: 14px; }
 .price--lg .price__whole { font-size: 28px; }
 .price--lg .price__cents { font-size: 20px; }

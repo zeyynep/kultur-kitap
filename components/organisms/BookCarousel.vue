@@ -43,8 +43,8 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
 </template>
 
 <style scoped>
-.bc { position: relative; --bc-card: clamp(130px, 8.1vw, 158px); }
-.bc__track { display: flex; gap: 20px; margin: 0 -6px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; scrollbar-width: none; }
+.bc { position: relative; --bc-card: 135px; }
+.bc__track { display: flex; gap: 20px; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 0 22px; scrollbar-width: none; }
 .bc__track::-webkit-scrollbar { display: none; }
 .bc__slide { position: relative; flex: 0 0 auto; width: var(--bc-card); scroll-snap-align: start; }
 .bc__rank { position: absolute; left: 0; top: 0; z-index: 2; width: 34px; height: 34px; border-radius: 50%; background: var(--navy-700); color: #fff; font-weight: 700; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 6px rgb(0 0 0 / 25%); }

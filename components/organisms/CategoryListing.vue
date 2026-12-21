@@ -62,7 +62,7 @@ usePageSeo({
 
 <template>
   <ListingLayout :active-slug="slug">
-    <ListingHeader :title="category.name" :breadcrumb="breadcrumb" :description="category.description" :count="category.bookCount">
+    <ListingHeader class="cl__lh" :title="category.name" :breadcrumb="breadcrumb" :description="category.description" :count="category.bookCount">
       <template #tools>
         <BestsellerPeriodBar :active="period" @select="(p) => update({ view: p })">
           <SortSelect
@@ -119,4 +119,8 @@ usePageSeo({
 .cl__ranked { list-style: none; padding: 0; margin: 0 0 20px; }
 .cl__rank-item { position: relative; }
 .cl__rank { position: absolute; left: -6px; top: -6px; z-index: 2; width: 28px; height: 28px; border-radius: 50%; background: var(--navy-700); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 13px; }
+@media (min-width: 1200px) {
+  .cl__lh :deep(.lh__desc), .cl__subs { display: none; }
+  .cl__featured { padding: 15px 22px 51px; margin-bottom: 64px; }
+}
 </style>

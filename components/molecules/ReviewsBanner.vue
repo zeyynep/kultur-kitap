@@ -44,7 +44,7 @@ const cards = computed(() => {
 </template>
 
 <style scoped>
-.rb { position: relative; display: grid; grid-template-columns: 26% 1fr; align-items: center; width: 100%; aspect-ratio: 8 / 1; background: linear-gradient(90deg, #f4f1ff 0%, #e3eafa 45%, #c8d6f3 100%); overflow: hidden; margin: 20px 0 10px; }
+.rb { position: relative; display: grid; grid-template-columns: 26% 1fr; align-items: center; width: 100%; aspect-ratio: 8.15 / 1; background: linear-gradient(90deg, #f4f1ff 0%, #e3eafa 45%, #c8d6f3 100%); overflow: hidden; margin: 0 0 77px; }
 .rb__notes { position: absolute; inset: -10px 0 -10px 24%; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(2, 1fr); gap: 10px 14px; pointer-events: none; opacity: 0.42; }
 .rb__note { transform: rotate(var(--r)); background: rgb(255 255 255 / 55%); border-radius: 4px; padding: 8px 10px; font-size: 10px; line-height: 1.35; color: #8792ad; overflow: hidden; }
 .rb__note b { display: block; color: #6c7796; margin-bottom: 4px; }

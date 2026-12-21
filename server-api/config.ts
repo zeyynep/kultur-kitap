@@ -5,6 +5,16 @@ import { fileURLToPath } from 'node:url'
 
 const here = dirname(fileURLToPath(import.meta.url))
 
+// Proje kökündeki .env dosyasını (varsa) yükle — Nuxt kendi .env yüklemesini yapar, Express için burada yapılır
+const envFile = resolve(here, '..', '.env')
+if (existsSync(envFile) && !process.env.VITEST) {
+  try {
+    process.loadEnvFile(envFile)
+  } catch {
+    console.warn('[api] .env dosyası okunamadı')
+  }
+}
+
 function env(name: string, fallback = ''): string {
   return process.env[name]?.trim() || fallback
 }

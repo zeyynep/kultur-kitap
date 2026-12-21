@@ -56,8 +56,8 @@ const lines = computed(() => cart.lines.slice(0, 4))
 
 <style scoped>
 .mc { position: relative; }
-.mc__box { display: flex; align-items: center; gap: 10px; border: 1.5px solid #fff; border-radius: 6px; padding: 4px 10px; color: #fff; height: 34px; }
-.mc__count { font-size: 20px; font-weight: 700; min-width: 12px; text-align: center; }
+.mc__box { display: flex; align-items: center; gap: 9px; border: 1px solid #fff; border-radius: 6px; padding: 0 9px; color: #fff; height: 32px; }
+.mc__count { font-size: 18px; font-weight: 700; min-width: 12px; text-align: center; }
 .mc__panel { position: absolute; right: 0; top: calc(100% + 10px); width: 320px; background: #fff; color: #333; border-radius: 6px; box-shadow: var(--shadow-pop); padding: 12px; z-index: 70; }
 .mc__panel::before { content: ''; position: absolute; top: -10px; left: 0; right: 0; height: 10px; }
 .mc__empty { display: flex; flex-direction: column; align-items: center; gap: 8px; color: #777; margin: 12px 0; }

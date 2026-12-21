@@ -125,21 +125,23 @@ watch(() => route.fullPath, () => {
 
 /* ---- Masaüstü: referanstaki iki satırlı header (≥1200px) ---- */
 @media (min-width: 1200px) {
-  .hdr { background: var(--navy-band); }
-  .hdr__top { display: flex; justify-content: space-between; align-items: center; height: 32px; margin: 0 2.5%; border-bottom: 1px solid rgb(255 255 255 / 28%); font-size: 12px; }
+  .hdr { background: var(--navy-band); padding-bottom: 8px; }
+  .hdr__top { display: flex; justify-content: space-between; align-items: center; height: 32px; padding-top: 3px; margin: 0 2.5%; border-bottom: 1px solid rgb(255 255 255 / 28%); font-size: 11px; }
   .hdr__top-links { display: flex; align-items: center; gap: 8px; }
   .hdr__top-links a { display: inline-flex; align-items: center; gap: 6px; }
   .hdr__top-links a:hover, .hdr__nav a:hover { text-decoration: underline; }
-  .hdr__inner { position: relative; height: 77px; padding: 0 2.5%; }
-  .hdr__nav { display: flex; align-items: center; gap: 25px; font-size: 12.5px; }
-  .hdr__cats { display: inline-flex; align-items: center; gap: 4px; height: 31px; padding: 0 10px; border: 1px solid #fff; border-radius: 4px; background: transparent; color: #fff; font-size: 12px; margin-right: -12px; }
+  .hdr__inner { position: relative; height: 73px; padding: 0 2.5%; }
+  .hdr__nav { display: flex; align-items: center; gap: 25px; font-size: 11px; }
+  .hdr__cats { display: inline-flex; align-items: center; gap: 3px; height: 31px; padding: 0 10px; border: 1px solid #fff; border-radius: 6px; background: transparent; color: #fff; font-size: 11px; margin-right: -11px; }
   .hdr__cats:hover { background: rgb(255 255 255 / 12%); }
   .hdr__logo { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -52%); padding: 0; }
   .hdr__actions { gap: 0; }
-  .hdr__kids { margin-right: 20px; }
-  .hdr__inline-search { display: block; width: clamp(200px, 19.5vw, 380px); margin-right: 18px; }
+  .hdr__kids { margin-right: 21px; }
+  .hdr__inline-search { display: block; width: clamp(200px, calc(173px + 7.55vw), 380px); margin-right: 18px; }
   .hdr__icon, .hdr__menu-btn { display: none; }
-  .hdr__member { margin-right: 10px; font-size: 13px; }
+  .hdr__member { margin-right: 11px; padding: 0; gap: 2px; font-size: 12px; }
+  .hdr__logo :deep(svg) { width: 118px; height: 47px; }
+  .hdr__kids-text { font-size: 19px; }
   .hdr__search { display: none; }
   .hdr--minimal .hdr__nav { visibility: hidden; }
 }

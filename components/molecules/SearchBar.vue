@@ -159,11 +159,11 @@ onMounted(() => {
 .sb__hist:hover { background: #f2f5fb; }
 .sb--page { box-shadow: 0 0 0 1px var(--line-strong); }
 /* Masaüstü header'daki satır içi arama kutusu (referans: beyaz kutu + gri büyüteç düğmesi) */
-.sb--inline { border-radius: 4px; box-shadow: none; }
-.sb--inline .sb__input { height: 32px; font-size: 15px; padding: 0 9px; border-radius: 4px 0 0 4px; color: #333; }
+.sb--inline { border-radius: 6px; box-shadow: none; }
+.sb--inline .sb__input { height: 33px; font-size: 14px; padding: 0 9px; border-radius: 6px 0 0 6px; color: #333; }
 .sb--inline .sb__input::placeholder { color: #777; }
 .sb--inline .sb__spin { top: 8px; }
-.sb--inline .sb__submit { width: 38px; background: #ced7e8; color: #8a93a3; border-radius: 0 4px 4px 0; }
+.sb--inline .sb__submit { width: 40px; background: #ced7e8; color: #8a93a3; border-radius: 0 6px 6px 0; }
 .sb--inline .sb__submit:hover { background: #b9c4da; color: #555; }
 .sb--inline .sb__panel { right: -38px; min-width: 360px; color: #333; }
 @media (max-width: 560px) {

@@ -35,7 +35,7 @@
   --font-body: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   --font-head: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
   --navy-band: #15377e;
-  --band-h: 440px;
+  --band-h: 447px;
   --header-h: 90px;
   --mobile-nav-h: 58px;
 }
@@ -142,14 +142,14 @@ p {
   .page-shell { margin: 0 2.5%; padding: 6px 6px 0; border-radius: 10px 10px 0 0; }
   .page-shell .container { padding-left: 0; padding-right: 0; }
   .is-home .page-shell { margin: 0; padding: 0; background: transparent; border-radius: 0; }
-  .is-home .page-shell .container { padding: 0 2.5%; }
+  .is-home .page-shell .container { padding: 0 calc(2.5% + 7px); }
 }
 
 /* Bölüm başlığı: "Çok Satan Kitaplarımız ............ Tümünü gör ❯" */
 .section-title {
   font-family: var(--font-head);
   font-weight: 700;
-  font-size: 24px;
+  font-size: 23px;
   color: var(--navy-500);
   letter-spacing: -0.2px;
 }

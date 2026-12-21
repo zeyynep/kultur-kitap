@@ -239,7 +239,7 @@ const recommendations: BooksellerRecommendations = {
 
 // --- Bannerlar ve kampanyalar ---
 const banners: Banner[] = [
-  { id: 'bn-1', title: 'Sıradaki', subtitle: 'kitabı seçmenize yardımcı olalım', text: 'Tarihten edebiyata, klasiklerden çağdaş eserlere uzanan geniş yelpazemizle kütüphanenize değer katacak kitaplar sizi bekliyor!', link: '/kitaplar', theme: 'navy', active: true, order: 1 },
+  { id: 'bn-1', title: 'Sıradaki', subtitle: 'kitabı seçmenize yardımcı olalım', text: 'Tarihten edebiyata, klasiklerden çağdaş eserlere uzanan\ngeniş yelpazemizle\nkütüphanenize değer katacak\nkitaplar sizi bekliyor!', link: '/kitaplar', theme: 'navy', active: true, order: 1 },
   { id: 'bn-2', title: 'Yeni Çıkanlar', subtitle: 'Aralık ayının yeni kitapları', text: 'Edebiyattan bilime, bu ay raflara gelen kitapların tamamını keşfedin.', link: '/yeni-cikanlar', theme: 'teal', active: true, order: 2 },
   { id: 'bn-3', title: 'Sert Kapak', subtitle: 've ciltli baskılar', text: 'Kütüphanenizin en özel köşesi için dayanıklı, özenli baskılar.', link: '/kitaplar?sort=price-desc', theme: 'wine', active: true, order: 3 },
   { id: 'bn-4', title: 'Klasikler', subtitle: 'dünya edebiyatının temel yapıtları', text: 'Hasan Âli Yücel Klasikleri dizisinden yüzlerce eser, titiz çevirilerle.', link: '/kategori/hasan-ali-yucel-klasikleri', theme: 'sand', active: true, order: 4 },

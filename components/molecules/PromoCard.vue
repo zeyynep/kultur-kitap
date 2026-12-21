@@ -67,17 +67,17 @@ defineProps<{ campaign: Campaign }>()
 
 <style scoped>
 .promo {
-  position: relative; display: block; aspect-ratio: 290 / 311; border-radius: 14px; overflow: hidden;
+  position: relative; display: block; aspect-ratio: 301 / 300; border-radius: 14px; overflow: hidden;
   container-type: inline-size;
   box-shadow: 0 10px 22px rgb(0 0 0 / 16%); transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 /* Referansta kart üzerine gelince büyür */
 .promo:hover { transform: scale(1.05); box-shadow: 0 16px 32px rgb(0 0 0 / 20%); z-index: 2; }
-.promo__body { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 6.2cqw 7.6cqw 0; }
-.promo__title { font-size: 6.4cqw; color: #333; line-height: 1.25; }
-.promo__highlight { font-size: 9.8cqw; line-height: 1.25; font-weight: 700; }
-.promo__text { font-size: 4.9cqw; color: #333; line-height: 1.5; max-width: 70%; margin-top: 2.5cqw; }
-.promo__btn { margin-top: 6cqw; display: inline-flex; align-items: center; gap: 2.4cqw; color: #fff; font-size: 4.6cqw; font-weight: 700; padding: 2.4cqw 5cqw; border-radius: 999px; box-shadow: 0 4px 10px rgb(0 0 0 / 22%); }
+.promo__body { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 3cqw 7.6cqw 0; }
+.promo__title { font-size: 6.05cqw; color: #333; line-height: 1.25; }
+.promo__highlight { font-size: 8.5cqw; line-height: 1.5; font-weight: 700; }
+.promo__text { font-size: 4.45cqw; color: #333; line-height: 7cqw; max-width: 70%; margin-top: 2.3cqw; }
+.promo__btn { margin-top: 7cqw; display: inline-flex; align-items: center; gap: 2.4cqw; color: #fff; font-size: 4.65cqw; font-weight: 700; padding: 2.7cqw 6cqw; border-radius: 999px; box-shadow: 0 4px 10px rgb(0 0 0 / 22%); }
 .promo__art { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 58%; }
 .promo__spark { fill: none; stroke: currentcolor; stroke-width: 1.6; opacity: 0.7; }
 .promo__spark--soft { stroke: #fff; opacity: 0.9; }

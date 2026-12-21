@@ -42,10 +42,12 @@ export function listBooks(req: Request, res: Response): void {
 
 /** POST /api/books/batch — kimlik listesine göre kart özetleri (sepet, okuma listesi) */
 export function booksBatch(req: Request, res: Response): void {
-  const ids: unknown = (req.body as { ids?: unknown } | undefined)?.ids
-  if (!Array.isArray(ids)) throw badRequest('ids dizisi gerekli.')
-  const set = new Set(ids.filter((x): x is string => typeof x === 'string').slice(0, 200))
-  ok(res, toSummaries(getBooks().filter((b) => set.has(b.id))))
+  const body = (req.body ?? {}) as { ids?: unknown; slugs?: unknown }
+  const ids = Array.isArray(body.ids) ? body.ids : null
+  const slugs = Array.isArray(body.slugs) ? body.slugs : null
+  if (!ids && !slugs) throw badRequest('ids veya slugs dizisi gerekli.')
+  const set = new Set((ids ?? slugs ?? []).filter((x): x is string => typeof x === 'string').slice(0, 200))
+  ok(res, toSummaries(getBooks().filter((b) => (ids ? set.has(b.id) : set.has(b.slug)))))
 }
 
 /** GET /api/books/:slug */

@@ -249,6 +249,7 @@ export interface Order {
   carrier: ShippingCarrier
   paymentMethod: PaymentMethod
   note: string
+  couponCode: string | null
   subtotal: number
   discountTotal: number
   shippingFee: number
@@ -265,6 +266,7 @@ export interface CreateOrderPayload {
   carrier: ShippingCarrier
   paymentMethod: PaymentMethod
   note: string
+  couponCode: string | null
   acceptTerms: boolean
 }
 
@@ -373,6 +375,31 @@ export interface AppConfigInfo {
   dataBackend: 'firestore' | 'json'
   freeShippingThreshold: number
   carriers: { id: ShippingCarrier; name: string; fee: number }[]
+}
+
+export interface CartValidationLine {
+  bookId: ID
+  requested: number
+  quantity: number
+  available: number
+  unitPrice: number
+  unitListPrice: number
+  lineTotal: number
+  adjusted: boolean
+  book: BookSummary | null
+}
+
+export interface CartValidation {
+  lines: CartValidationLine[]
+  itemCount: number
+  titleCount: number
+  listTotal: number
+  subtotal: number
+  couponCode: string | null
+  couponDiscount: number
+  couponError: string | null
+  freeShippingRemaining: number
+  messages: string[]
 }
 
 export interface ContactMessage {

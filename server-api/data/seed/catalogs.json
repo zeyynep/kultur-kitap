@@ -5,7 +5,7 @@
     "year": 2026,
     "description": "Tüm dizilerimizdeki kitapların fiyat ve ISBN bilgilerini içeren genel katalog.",
     "file": "/katalog/kultur-kitap-genel-katalog-2026.pdf",
-    "sizeKb": 0
+    "sizeKb": 57
   },
   {
     "id": "ktl-2",
@@ -13,6 +13,6 @@
     "year": 2026,
     "description": "Okul öncesi, okul çağı ve resimli kitaplarımızın kataloğu.",
     "file": "/katalog/kultur-kitap-cocuk-katalog-2026.pdf",
-    "sizeKb": 0
+    "sizeKb": 47
   }
 ]

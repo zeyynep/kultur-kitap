@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /hesabim
+Disallow: /sepet
+Disallow: /odeme
+Disallow: /siparis-onay
+Disallow: /uyelik
+Disallow: /arama
+
+Sitemap: http://localhost:3000/sitemap.xml

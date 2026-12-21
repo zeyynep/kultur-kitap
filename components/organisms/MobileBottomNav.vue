@@ -3,6 +3,7 @@
 const ui = useUiStore()
 const auth = useAuthStore()
 const cart = useCartStore()
+const hydrated = useHydrated()
 function account() {
   if (auth.isLoggedIn) void navigateTo('/hesabim')
   else ui.openLogin()
@@ -17,7 +18,7 @@ function account() {
       <span class="mbn__bubble"><BaseIcon name="basket" :size="24" /><ClientOnly><b v-if="cart.count" class="mbn__count">{{ cart.count }}</b></ClientOnly></span>
       <span>Sepetim</span>
     </NuxtLink>
-    <button type="button" class="mbn__item" @click="account"><BaseIcon name="user" :size="20" /><span>{{ auth.isLoggedIn ? 'Hesabım' : 'Üyelik' }}</span></button>
+    <button type="button" class="mbn__item" @click="account"><BaseIcon name="user" :size="20" /><span>{{ hydrated && auth.isLoggedIn ? 'Hesabım' : 'Üyelik' }}</span></button>
     <button type="button" class="mbn__item" :aria-expanded="ui.categoryDrawerOpen" @click="ui.toggleDrawer(true)"><BaseIcon name="menu" :size="20" /><span>Menü</span></button>
   </nav>
 </template>

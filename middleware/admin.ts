@@ -8,6 +8,7 @@ export default defineNuxtRouteMiddleware(async (to) => {
   await auth.init()
   if (!auth.isLoggedIn) return navigateTo({ path: '/uyelik/giris', query: { redirect: to.fullPath } })
   if (!auth.isAdmin) {
-    return abortNavigation(createError({ statusCode: 403, statusMessage: 'Bu sayfaya erişim yetkiniz yok.' }))
+    useToast().error('Bu sayfaya erişim yetkiniz yok. Yönetim paneli yalnızca yöneticilere açıktır.')
+    return navigateTo('/', { replace: true })
   }
 })

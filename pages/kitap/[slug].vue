@@ -244,10 +244,10 @@ useHead({
 <style scoped>
 .bd { padding-top: 4px; }
 .bd__bc { margin: 4px 0 10px; }
-.bd__grid { display: grid; grid-template-columns: 250px minmax(0, 1fr) 260px; gap: 30px; align-items: start; }
+.bd__grid { display: grid; grid-template-columns: 230px minmax(0, 1fr) 250px; gap: 24px; align-items: start; }
 .bd__series { font-variant: small-caps; letter-spacing: 0.6px; font-size: 13px; margin: 0 0 4px 16px; color: #222; }
 .bd__cover { position: relative; border: 0; background: none; padding: 0 0 0 12px; cursor: zoom-in; }
-.bd__cover img { width: 214px; height: auto; box-shadow: 0 10px 24px rgb(0 0 0 / 28%); }
+.bd__cover img { width: 200px; height: auto; box-shadow: 0 10px 24px rgb(0 0 0 / 28%); }
 .bd__ribbon { position: absolute; right: 18px; bottom: 30px; }
 .bd__share { display: flex; align-items: center; gap: 12px; margin: 42px 0 0 8px; font-size: 13px; color: #555; }
 .bd__share a:hover { color: var(--navy-700); }
@@ -282,7 +282,7 @@ useHead({
 .bd__soldout { font-size: 13px; display: flex; gap: 8px; align-items: center; }
 .bd__rl-ph { font-size: 12px; padding: 14px 4px; text-align: center; }
 .bd__ship { font-size: 12.5px; font-weight: 700; margin: 4px 0; }
-@media (max-width: 1100px) {
+@media (max-width: 980px) {
   .bd__grid { grid-template-columns: 220px 1fr; }
   .bd__buy { grid-column: 1 / -1; position: static; max-width: 420px; }
   .bd__add { margin-right: 0; }

@@ -11,6 +11,8 @@ const searchOpen = ref(false)
 const accountOpen = ref(false)
 const accountRoot = ref<HTMLElement | null>(null)
 const { logout } = useAuth()
+const hydrated = useHydrated()
+const loggedIn = computed(() => hydrated.value && auth.isLoggedIn)
 const minimal = computed(() => route.path === '/sepet' || route.path.startsWith('/odeme'))
 
 function onAccountClick() {
@@ -41,11 +43,11 @@ watch(() => route.fullPath, () => {
           <BaseIcon :name="searchOpen ? 'close' : 'search'" :size="20" />
         </button>
         <div ref="accountRoot" class="hdr__account">
-          <button type="button" class="hdr__member" :aria-expanded="auth.isLoggedIn ? accountOpen : undefined" @click.stop="onAccountClick">
+          <button type="button" class="hdr__member" :aria-expanded="loggedIn ? accountOpen : undefined" @click.stop="onAccountClick">
             <BaseIcon name="user" :size="22" />
-            <span class="hdr__member-text">{{ auth.isLoggedIn ? 'Hesabım' : 'Üyelik' }}</span>
+            <span class="hdr__member-text">{{ loggedIn ? 'Hesabım' : 'Üyelik' }}</span>
           </button>
-          <div v-if="accountOpen && auth.isLoggedIn" class="hdr__menu" role="menu">
+          <div v-if="accountOpen && loggedIn" class="hdr__menu" role="menu">
             <p class="hdr__menu-name">{{ auth.displayName }}</p>
             <NuxtLink to="/hesabim" role="menuitem">Hesabım</NuxtLink>
             <NuxtLink to="/hesabim/siparisler" role="menuitem">Siparişlerim</NuxtLink>

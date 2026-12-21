@@ -3,6 +3,7 @@ const apiBase = process.env.NUXT_API_BASE || 'http://localhost:4000'
 
 const staticPages = [
   '/hakkimizda',
+  '/kitabevleri',
   '/about-us',
   '/satis-ve-iade-hakkinda',
   '/gizlilik-politikasi',

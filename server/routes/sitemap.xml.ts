@@ -31,7 +31,7 @@ export default defineEventHandler(async (event) => {
   }
   const urls = new Set<string>([
     '/', '/kitaplar', '/cok-satanlar', '/yeni-cikanlar', '/tekrar-baskilar', '/kitapcilarimiz-oneriyor', '/okuma-listesinin-favorileri',
-    '/yazarlar', '/diziler', '/blog', '/katalog', '/iletisim', '/insan-kaynaklari', '/hakkimizda', '/about-us', '/satis-ve-iade-hakkinda',
+    '/yazarlar', '/diziler', '/blog', '/katalog', '/iletisim', '/insan-kaynaklari', '/hakkimizda', '/kitabevleri', '/about-us', '/satis-ve-iade-hakkinda',
     '/gizlilik-politikasi', '/kullanim-kosullari', '/mesafeli-satis-sozlesmesi', '/on-bilgilendirme-formu', '/kargo-bilgilendirme',
     '/sik-sorulan-sorular', '/kisisel-verilerin-korunmasi', '/islem-rehberi', '/siparis-takip'
   ])

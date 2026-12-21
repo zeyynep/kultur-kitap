@@ -51,8 +51,8 @@ const detailUrl = computed(() => `/kitap/${props.book.slug}`)
   align-items: center;
   background: #fff;
   border-radius: 6px;
-  box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
-  padding: 8px 7px 8px;
+  box-shadow: 0 8px 16px rgb(0 0 0 / 9%);
+  padding: 0 7px 7px;
   text-align: center;
   height: 100%;
   min-width: 0;
@@ -61,8 +61,8 @@ const detailUrl = computed(() => `/kitap/${props.book.slug}`)
 .book-card__ribbon { position: absolute; right: -7px; bottom: 10px; }
 .book-card__soldout { position: absolute; left: 0; top: 0; }
 .book-card__title {
-  margin: 16px 4px 0;
-  font-size: 14px;
+  margin: 10px 2px 0;
+  font-size: 13.5px;
   font-weight: 700;
   color: #3a3a3a;
   line-height: 18px;
@@ -74,8 +74,8 @@ const detailUrl = computed(() => `/kitap/${props.book.slug}`)
   word-break: break-word;
 }
 .book-card__title a:hover { color: var(--navy-700); }
-.book-card__author { font-size: 10.5px; margin-top: 2px; min-height: 16px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.book-card__price { margin: 12px 0 4px; }
+.book-card__author { font-size: 10px; margin-top: 2px; min-height: 16px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.book-card__price { margin: 10px 0 4px; }
 .book-card__add {
   margin-top: auto;
   width: 100%;

@@ -18,7 +18,15 @@ usePageSeo({
   title: 'Anasayfa',
   description: 'Modern klasikler, Hasan Âli Yücel Klasikleri, tarih, sanat, şiir, felsefe, çocuk kitapları ve daha fazlası. Kültür Kitap Yayınları (eğitim projesi).'
 })
-useHead({ titleTemplate: 'Kültür Kitap Yayınları' })
+useHead({ titleTemplate: 'Kültür Kitap Yayınları', bodyAttrs: { class: 'is-home' } })
+
+/** Slider kolajı ve alt bannerlar için benzersiz kapak listesi (özgün SVG kapaklar) */
+const covers = computed(() => {
+  const d = data.value
+  if (!d) return []
+  return [...new Set([...d.newBooks, ...d.bestsellers, ...d.reprints].map((b) => b.coverImage))]
+})
+const fanCovers = computed(() => covers.value.slice(3, 8))
 </script>
 
 <template>
@@ -26,12 +34,25 @@ useHead({ titleTemplate: 'Kültür Kitap Yayınları' })
     <h1 class="sr-only">Kültür Kitap Yayınları — modern klasikler, klasikler dizisi, tarih, sanat, şiir, felsefe, çocuk kitapları</h1>
     <DataState :error="error" :loading="!data && !error" @retry="refresh()">
       <template v-if="data">
-        <HeroSlider :banners="data.banners" />
-
-        <NuxtLink to="/sik-sorulan-sorular" class="home__app" aria-label="Mobil deneyim hakkında">
-          <BaseIcon name="phone" :size="30" />
-          <span>Yepyeni <strong>Kültür Kitap</strong> deneyimi: üye olun, okuma listenizi oluşturun!</span>
-        </NuxtLink>
+        <!-- Referans: lacivert zemin üzerinde beyaz çerçeveli slider + mobil uygulama bandı -->
+        <div class="home__top">
+          <div class="home__frame">
+            <HeroSlider :banners="data.banners" :covers="covers" />
+            <div class="home__app">
+              <svg class="home__app-phone" viewBox="0 0 64 64" aria-hidden="true">
+                <rect x="20" y="12" width="22" height="40" rx="4" transform="rotate(-18 31 32)" fill="none" stroke="#fff" stroke-width="3" />
+                <path d="M10 18 q-6 10 0 20 M4 14 q-9 14 0 28 M50 30 q5 9 -1 18 M56 26 q8 13 -1 26" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+              <p class="home__app-text">Yepyeni <strong>Kültür Kitap Mobil APP</strong> deneyimi için QR kodu okut!</p>
+              <span class="home__app-stores">
+                <img src="/img/qr-android.svg" alt="Örnek QR kodu (Android)" width="66" height="66" loading="lazy">
+                <span class="home__store"><small>GET IT ON</small>Google Play</span>
+                <img src="/img/qr-ios.svg" alt="Örnek QR kodu (iOS)" width="66" height="66" loading="lazy">
+                <span class="home__store"><small>Download on the</small>App Store</span>
+              </span>
+            </div>
+          </div>
+        </div>
 
         <div class="container">
           <div class="home__promos">
@@ -43,38 +64,59 @@ useHead({ titleTemplate: 'Kültür Kitap Yayınları' })
             <BookCarousel :books="data.bestsellers" label="Çok satan kitaplarımız" />
           </section>
 
-          <NuxtLink to="/blog" class="home__reviews">
-            <span class="home__reviews-text">Kültür Kitap’tan <strong>Kitap Yorumlarımız…</strong></span>
-            <span class="home__reviews-cta">ŞİMDİ OKUMAYA BAŞLA ↘</span>
-          </NuxtLink>
+          <CategoryTagCloud />
+
+          <ReviewsBanner :notes="data.blog.map((p) => p.title)" />
 
           <section class="section">
             <SectionHeading title="Yeni Çıkan Kitaplar" to="/yeni-cikanlar" />
             <BookCarousel :books="data.newBooks" label="Yeni çıkan kitaplar" />
           </section>
-        </div>
 
-        <BooksellerPromo :intro="data.booksellerIntro" />
+          <BooksellerPromo :intro="data.booksellerIntro" />
 
-        <div class="container">
           <section class="section">
             <SectionHeading title="Tekrar Baskılar" />
             <BookCarousel :books="data.reprints" label="Tekrar baskılar" />
           </section>
+        </div>
 
-          <FeaturedBookSlider :books="data.featured" />
+        <FeaturedBookSlider :books="data.featured" />
 
+        <div class="container">
           <section class="section">
             <SectionHeading title="BLOG" to="/blog" />
             <div class="home__blog">
               <BlogCard v-for="p in data.blog" :key="p.id" :post="p" />
             </div>
           </section>
+        </div>
 
-          <div class="home__banners">
-            <NuxtLink to="/kategori/hasan-ali-yucel-klasikleri" class="home__banner home__banner--a"><span>Klasikler Dizisi</span><strong>CİLTLİ KİTAPLAR</strong></NuxtLink>
-            <NuxtLink to="/kitaplar?sort=price-desc" class="home__banner home__banner--b"><span>Sert Kapaklı</span><strong>KİTAPLAR</strong></NuxtLink>
-          </div>
+        <!-- Referanstaki iki geniş dizi banner'ı (özgün çizim + kendi kapaklarımız) -->
+        <div class="home__banners">
+          <NuxtLink to="/kategori/hasan-ali-yucel-klasikleri" class="home__banner home__banner--a">
+            <span class="home__spines" aria-hidden="true"><i v-for="n in 5" :key="n" /></span>
+            <span class="home__banner-copy">
+              <BaseLogo color="#17357f" :width="92" />
+              <span class="home__banner-kicker">Klasikler Dizisi</span>
+              <span class="home__banner-rule" aria-hidden="true" />
+              <strong>CİLTLİ KİTAPLAR</strong>
+            </span>
+          </NuxtLink>
+          <NuxtLink to="/kitaplar?sort=price-desc" class="home__banner home__banner--b">
+            <span class="home__banner-copy home__banner-copy--left">
+              <span class="home__banner-kicker">SERT KAPAKLI</span>
+              <strong>KİTAPLAR</strong>
+              <BaseLogo color="#7a1424" :width="80" />
+            </span>
+            <span class="home__fan" aria-hidden="true">
+              <img v-for="(c, i) in fanCovers" :key="c" :src="c" alt="" width="150" height="214" loading="lazy" :style="{ '--i': i }">
+            </span>
+          </NuxtLink>
+        </div>
+
+        <div class="container">
+          <RecentlyViewed />
         </div>
       </template>
     </DataState>
@@ -83,29 +125,55 @@ useHead({ titleTemplate: 'Kültür Kitap Yayınları' })
 
 <style scoped>
 .home { padding-top: 0; }
-.home__app { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 14px 7px 0; background: #1659a8; color: #fff; padding: 12px 16px; font-size: 22px; }
-.home__app strong { font-weight: 700; }
-.home__promos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; margin: 48px 0 20px; }
-.home__reviews { display: flex; flex-direction: column; justify-content: center; min-height: 124px; padding: 18px 40px 18px 34%; background: linear-gradient(90deg, #f3f0ff, #e7eefc); border-radius: 4px; position: relative; overflow: hidden; }
-.home__reviews::before { content: ''; position: absolute; left: 4%; top: 18px; width: 22%; height: 90px; background: radial-gradient(circle at 30% 40%, #f2b8a2 0 16px, transparent 17px), radial-gradient(circle at 65% 45%, #8aa6d6 0 16px, transparent 17px), linear-gradient(#6fa38f, #6fa38f) 10% 80% / 80% 26px no-repeat; }
-.home__reviews-text { font-size: 30px; color: var(--navy-700); }
-.home__reviews-cta { align-self: flex-end; color: var(--navy-700); font-weight: 700; font-size: 13px; }
+.home__top { padding: 0 7px; }
+.home__frame { background: #fff; }
+.home__app { display: flex; align-items: center; justify-content: center; gap: 2.5%; margin-top: 14px; background: #0058a0; color: #fff; padding: 6px 4%; min-height: 64px; }
+.home__app-phone { width: 62px; height: 62px; flex-shrink: 0; }
+.home__app-text { margin: 0; font-size: clamp(16px, 1.85vw, 38px); line-height: 1.15; white-space: nowrap; }
+.home__app-text strong { font-weight: 800; }
+.home__app-stores { display: flex; align-items: center; gap: 10px; margin-left: auto; flex-shrink: 0; }
+.home__app-stores img { width: clamp(46px, 4.2vw, 82px); height: auto; border: 2px solid #fff; }
+.home__store { white-space: nowrap; display: inline-flex; flex-direction: column; justify-content: center; background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 6px; padding: 3px 12px 4px; font-size: clamp(12px, 1.05vw, 20px); font-weight: 600; line-height: 1.05; margin-right: clamp(8px, 1.8vw, 44px); }
+.home__store:last-child { margin-right: 0; }
+.home__store small { font-size: 0.45em; font-weight: 400; text-transform: uppercase; letter-spacing: 0.3px; }
+.home__promos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.7%; margin: 48px 0 70px; padding: 0 0.8%; }
 .home__blog { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
-.home__banners { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 30px 0 70px; }
-.home__banner { display: flex; flex-direction: column; justify-content: center; padding: 30px 40px; min-height: 160px; border: 10px solid #fff; box-shadow: 0 2px 10px rgb(0 0 0 / 15%); }
-.home__banner span { font-size: 15px; }
-.home__banner strong { font-size: 30px; font-family: var(--font-head); }
-.home__banner--a { background: linear-gradient(90deg, #e9e4da, #fff); color: var(--navy-700); }
-.home__banner--b { background: linear-gradient(90deg, #f6e9e9, #e8d0d0); color: #8a1220; }
+.home__banners { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 30px 10px 60px; }
+.home__banner { position: relative; display: flex; align-items: center; overflow: hidden; aspect-ratio: 3.4; border: 10px solid #fff; box-shadow: 0 0 0 1px #ddd, 0 2px 8px rgb(0 0 0 / 15%); transition: box-shadow 0.2s; }
+.home__banner:hover { box-shadow: 0 0 0 1px #ccc, 0 6px 18px rgb(0 0 0 / 22%); }
+.home__banner--a { background: linear-gradient(90deg, #d9d2c4, #f3f0ea 40%, #ece8e1); color: #17357f; justify-content: center; }
+.home__banner--b { background: radial-gradient(120% 140% at 30% 40%, #f6ecec, #e3c9cb 70%); color: #7a1424; }
+.home__banner-copy { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; margin-left: 18%; }
+.home__banner-copy--left { align-items: flex-start; margin-left: 9%; gap: 0; }
+.home__banner-kicker { font-size: clamp(16px, 1.9vw, 36px); font-weight: 700; line-height: 1.1; }
+.home__banner-rule { width: 90%; height: 2px; background: linear-gradient(90deg, transparent, #a08a5e, transparent); margin: 6px 0; }
+.home__banner strong { font-size: clamp(24px, 2.9vw, 56px); font-weight: 800; letter-spacing: 1px; line-height: 1.05; }
+.home__banner-copy--left :deep(.logo) { margin-top: 14px; }
+/* sol: ciltli kitap sırtları */
+.home__spines { position: absolute; left: 0; top: 0; bottom: 0; width: 30%; display: flex; gap: 3px; align-items: stretch; }
+.home__spines i { flex: 1; background: linear-gradient(90deg, #7d1010, #b9201f 40%, #8a1414); box-shadow: inset -3px 0 6px rgb(0 0 0 / 30%); position: relative; }
+.home__spines i:nth-child(even) { background: linear-gradient(90deg, #d8cfbd, #f4efe4 45%, #cfc4ae); }
+.home__spines i::before, .home__spines i::after { content: ''; position: absolute; left: 12%; right: 12%; height: 3px; background: #c9a24a; }
+.home__spines i::before { top: 16%; }
+.home__spines i::after { bottom: 16%; }
+/* sağ: yelpaze şeklinde kapaklar */
+.home__fan { position: absolute; right: 4%; bottom: -6%; height: 105%; width: 52%; }
+.home__fan img { position: absolute; bottom: 0; height: 100%; width: auto; aspect-ratio: 150 / 214; object-fit: cover; right: calc(var(--i) * 15%); transform: rotate(calc(8deg - var(--i) * 4deg)); transform-origin: bottom center; box-shadow: -6px 4px 14px rgb(0 0 0 / 35%); }
+@media (min-width: 1200px) {
+  .home__top { padding: 0 2.5%; }
+  .home__frame { padding: 6px; border-radius: 10px; box-shadow: 0 4px 18px rgb(0 0 0 / 18%); }
+}
 @media (max-width: 1023px) {
-  .home__promos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .home__promos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 0; }
   .home__blog { grid-template-columns: 1fr; gap: 40px; }
-  .home__reviews { padding-left: 24px; }
-  .home__reviews::before { display: none; }
-  .home__reviews-text { font-size: 22px; }
-  .home__app { font-size: 15px; }
+  .home__store { display: none; }
+  .home__app { justify-content: center; }
+  .home__app-text { white-space: normal; font-size: 16px; }
+  .home__banners { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
-  .home__banners { grid-template-columns: 1fr; }
+  .home__app-stores { display: none; }
+  .home__app-phone { width: 40px; height: 40px; }
+  .home__app-text { font-size: 14px; }
 }
 </style>

@@ -5,7 +5,8 @@
  */
 import type { BookSummary } from '~/types'
 
-withDefaults(defineProps<{ books: BookSummary[]; label: string; cardWidth?: number }>(), { cardWidth: 135 })
+const props = defineProps<{ books: BookSummary[]; label: string; cardWidth?: number }>()
+const slideStyle = computed(() => (props.cardWidth ? { width: `${props.cardWidth}px` } : undefined))
 const track = ref<HTMLElement | null>(null)
 const atStart = ref(true)
 const atEnd = ref(false)
@@ -32,7 +33,7 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
   <div class="bc" role="region" :aria-label="label">
     <button type="button" class="bc__arrow bc__arrow--prev" :disabled="atStart" aria-label="Önceki kitaplar" @click="scrollBy(-1)">❬</button>
     <div ref="track" class="bc__track" tabindex="0" @scroll.passive="update">
-      <div v-for="(b, i) in books" :key="b.id" class="bc__slide" :style="{ width: `${cardWidth}px` }">
+      <div v-for="(b, i) in books" :key="b.id" class="bc__slide" :style="slideStyle">
         <BookCard :book="b" :eager="i < 4" />
       </div>
     </div>
@@ -41,10 +42,10 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
 </template>
 
 <style scoped>
-.bc { position: relative; }
-.bc__track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; scrollbar-width: none; }
+.bc { position: relative; --bc-card: clamp(130px, 8.1vw, 158px); }
+.bc__track { display: flex; gap: 20px; margin: 0 -6px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; scrollbar-width: none; }
 .bc__track::-webkit-scrollbar { display: none; }
-.bc__slide { flex: 0 0 auto; scroll-snap-align: start; }
+.bc__slide { flex: 0 0 auto; width: var(--bc-card); scroll-snap-align: start; }
 .bc__arrow { position: absolute; top: 34%; z-index: 3; border: 0; background: transparent; font-size: 44px; line-height: 1; color: #111; padding: 0 2px; text-shadow: 0 0 4px #fff; }
 .bc__arrow:disabled { opacity: 0.15; cursor: default; }
 .bc__arrow--prev { left: -8px; }

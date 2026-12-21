@@ -10,13 +10,13 @@ Render: **SSR** sunucu tarafında, **SSG** derleme sırasında statik, **CSR** y
 | 3 | Kategori | `/kitap/{kategori}` | `/kategori/[slug]` | Listeleme / SSR | CategoryListing, CategoryMenu, BestsellerPeriodBar, SortSelect, BookCarousel, BookGrid, Pagination | ✅ |
 | 4 | Alt kategori | `/kitap/{kategori}/{alt}` | `/kategori/[slug]/[alt]` | Listeleme / SSR (iç içe dinamik) | CategoryListing | ✅ |
 | 5 | Kitap detay | `/{slug}.aspx` | `/kitap/[slug]` | Detay / SSR | BaseCover, BasePrice, ReadingListButton, BookCarousel, Breadcrumb | ✅ |
-| 6 | Yazarlar | `/yazarlar` (doğrulanamadı) | `/yazarlar` | Liste / SSR | ListingLayout, BaseAvatar | ✅ |
+| 6 | Yazarlar | `/yazarlar` | `/yazarlar?harf=&q=` | Liste / SSR | Harf kutuları, öne çıkan yazar bulutu, "Yazar Ara", AuthorStrip ×3; harf/aramada isim kutucukları | ✅ |
 | 7 | Yazar / çevirmen detay | `/yazarlar/{slug}` | `/yazar/[slug]` | Detay / SSR | BaseAvatar, SortSelect, BookGrid | ✅ |
 | 8 | Kitap dizileri | — | `/diziler` | Liste / SSR | ListingLayout | ✅ (EKLENDİ) |
 | 9 | Dizi detay | — | `/dizi/[slug]` | Listeleme / SSR | BookGrid, Pagination | ✅ (EKLENDİ) |
 | 10 | Arama sonuçları | `/arama/search` | `/arama?q=&tur=` | Arama / SSR | SearchBar, SortSelect, BookGrid, Pagination | ✅ |
 | 11 | Çok satanlar | `/cok-satanlar` | `/cok-satanlar?view=&kategori=` | Listeleme / SSR | BookCard, BaseSelect | ✅ |
-| 12 | Yeni çıkanlar | `/yeni-cikanlar` | `/yeni-cikanlar` | Listeleme / SSR | BookGrid, Pagination | ✅ |
+| 12 | Yeni çıkanlar | `/yeni-cikanlar` | `/yeni-cikanlar`, `/yeni-cikanlar?grup=` | Listeleme / SSR | Kategori menüsü + ShelfCarousel bölümleri (Kurgu, Çocuk, Kurgu Dışı, Bu Ay, Bu Yıl); "Tümünü gör" → BookGrid + Pagination | ✅ |
 | 13 | Tekrar baskılar | (ana sayfa bölümü) | `/tekrar-baskilar` | Listeleme / SSR | BookGrid | ✅ |
 | 14 | Kitapçılarımız Öneriyor | `/kitapcilarimiz-oneriyor` | `/kitapcilarimiz-oneriyor` | İçerik / SSR | BookstorePickCard | ✅ |
 | 15 | Okuma listesinin favorileri | `/ozel/okuma-listesinin-favori-kitaplari` | `/okuma-listesinin-favorileri` | Listeleme / SSR | BookCard | ✅ |
@@ -59,7 +59,8 @@ Render: **SSR** sunucu tarafında, **SSG** derleme sırasında statik, **CSR** y
 | 52 | Admin kullanıcılar | — | `/admin/kullanicilar`, `/admin/kullanicilar/[uid]` | Yönetim / CSR | AddressCard | ✅ |
 | 53 | Admin içerik yönetimi | — | `/admin/icerik` | Yönetim / CSR | BookPicker, AppModal | ✅ |
 | 54 | 404 / hata | — | `error.vue` | Hata | SearchBar | ✅ |
-| 55 | Kitabevlerimiz | `/kitabevleri` | `/kitabevleri` | Kurumsal / SSG | Breadcrumb (örnek mağaza bilgileri, şehir filtresi) | ✅ |
+| 55 | Kitabevlerimiz | `/kitabevleri` | `/kitabevleri?sehir=` | Kurumsal / SSG | "Tüm Şehirler" seçimi, taşan görselli mağaza kartları (örnek bilgiler) | ✅ |
+| 56 | Kitabevi detay | `/magazalar/{slug}` | `/kitabevleri/[slug]` | Detay / SSR | Vitrin görseli + ad, tematik "#1…" kitap seçkisi, iletişim/çalışma saatleri kartı | ✅ |
 
 Ek sunucu rotaları: `/sitemap.xml` (dinamik), `/robots.txt` (statik), `/api/**` (Express vekili).
 Referansta olup projede **olmayanlar**: "İş Çocuk" alt sitesi (`/is-cocuk`), "Kitap Yorumları" sayfası, "En çok incelenen 50 kitap", "Tadımlık" PDF önizleme — kapsam dışı bırakıldı (bkz. README "Bilinen eksikler").

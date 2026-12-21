@@ -2,9 +2,10 @@
 
 Hiyerarşi: **Atom → Molecule → Organism → Template (layout) → Page**. Bileşenler `components/` altında Nuxt tarafından otomatik içe aktarılır (`pathPrefix: false`).
 
-## Atoms (18) — `components/atoms`
+## Atoms (19) — `components/atoms`
 | Bileşen | Görev | Referanstaki karşılığı |
 |---|---|---|
+| StoreIllustration | Kitabevi vitrin çizimi (tona göre renklenir) | Kitabevleri sayfasındaki mağaza fotoğrafları (özgün karşılık) |
 | BaseButton | Turuncu/lacivert/gri/çerçeveli/tehlike butonlar, link veya button olarak | "Sepete Ekle", "GİRİŞ", "SEPETİ ONAYLA" |
 | BaseInput | Kutulu veya alt çizgili (`line`) giriş | Üye girişi modalındaki alt çizgili alanlar |
 | BaseTextarea, BaseSelect, BaseCheckbox, BaseRadio, BaseLabel | Form öğeleri (erişilebilir) | "Beni Hatırla", "Fatura Adresim Farklı", kargo/ödeme radyoları |
@@ -16,7 +17,7 @@ Hiyerarşi: **Atom → Molecule → Organism → Template (layout) → Page**. B
 | BaseLogo | Özgün logo (gerçek logo kullanılmadı) | Header logosu |
 | BackToTop | Sağ alttaki turuncu yuvarlak "yukarı" butonu | Aynı |
 
-## Molecules (23) — `components/molecules`
+## Molecules (24) — `components/molecules`
 | Bileşen | Görev |
 |---|---|
 | **BookCard** | Referans kitap kartı: kapak, 2 satırlık ortalı başlık, turuncu yazar, lacivert fiyat, gri→turuncu "Sepete Ekle", şerit ve TÜKENDİ |
@@ -37,10 +38,11 @@ Hiyerarşi: **Atom → Molecule → Organism → Template (layout) → Page**. B
 | BlogCard, PromoCard, BookstorePickCard | Ana sayfa blog (yuvarlak görsel), kampanya kartı (hover'da büyür), kitapçı önerisi |
 | BookPicker | Yönetim paneli: sıralı kitap listesi seçici |
 | CategoryTagCloud | Ana sayfa "Öne Çıkan Kategorilerimiz" etiket bulutu (farklı boyut/renkte #Kategori bağlantıları) |
+| AuthorStrip | Yazarlar sayfasındaki yuvarlak portreli, oklu yazar şeridi |
 | ReviewsBanner | Ana sayfa "Kitap Yorumlarımız…" bandı (özgün SVG illüstrasyon + soluk yorum kartları) |
 
-## Organisms (26) — `components/organisms`
-AppHeader, AppFooter, MiniCart, CategoryDrawer, CategoryMenu, MobileBottomNav, HeroSlider, FeaturedBookSlider, BooksellerPromo, BookCarousel, BookGrid, ListingLayout, ListingHeader, CategoryListing, LoginModal, AddressFormModal, CheckoutSummary, OrderDetail, ConfirmDialog, CoverLightbox, ToastContainer, AccountNav, AdminSidebar, StaticPage, DemoNotice, RecentlyViewed ("Son Gezdiklerim").
+## Organisms (27) — `components/organisms`
+AppHeader, AppFooter, MiniCart, CategoryDrawer, CategoryMenu, MobileBottomNav, HeroSlider, FeaturedBookSlider, BooksellerPromo, BookCarousel, BookGrid, ListingLayout, ListingHeader, CategoryListing, LoginModal, AddressFormModal, CheckoutSummary, OrderDetail, ConfirmDialog, CoverLightbox, ToastContainer, AccountNav, AdminSidebar, StaticPage, DemoNotice, RecentlyViewed ("Son Gezdiklerim"), ShelfCarousel (Yeni Çıkanlar sayfasındaki raf görünümlü kitap slider'ı). BookCarousel'e `ranked` ("#1, #2…" rozetleri) seçeneği eklendi.
 
 ## Templates / Layouts (5) — `layouts/`
 `default` (müşteri arayüzü), `auth` (üyelik), `account` (hesabım), `checkout` (sepet/ödeme — referanstaki sade header), `admin` (müşteri arayüzünden ayrı koyu tema).

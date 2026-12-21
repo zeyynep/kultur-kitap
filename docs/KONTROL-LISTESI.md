@@ -12,7 +12,7 @@
 | Composable | ≥ 6 | ✅ 14 | `composables/` |
 | Middleware | ≥ 3 | ✅ 4 (auth, guest, admin, cart-not-empty) | `middleware/` |
 | Dinamik / iç içe route | ≥ 4 | ✅ 10 | `kitap/[slug]`, `kategori/[slug]/[alt]`, `yazar/[slug]`, `dizi/[slug]`, `blog/[slug]`, `hesabim/siparisler/[id]`, `admin/kitaplar/[id]`, `admin/siparisler/[id]`, `admin/kullanicilar/[uid]`, `siparis-onay/[orderNo]` |
-| Express endpoint | ≥ 12 | ✅ 83 rota tanımı | `server-api/routes/index.ts` |
+| Express endpoint | ≥ 12 | ✅ 85 rota tanımı | `server-api/routes/index.ts` |
 | json-server kullanılmadı | ✓ | ✅ | — |
 | Aktif Firestore koleksiyonu | ≥ 4 | ✅ 6 (users, carts, readingLists, addresses, orders, messages) | `server-api/services/userStore.ts` |
 | Kitap / kategori / yazar / dizi / çevirmen / blog | 100/10/20/5/10/10 | ✅ 109/65/60/7/10/10 | `server-api/data/seed` |

@@ -80,3 +80,10 @@ Tüm kayıtlar 21 Aralık 2026 tarihli tek bir çalışma oturumuna aittir.
 - **Çıktı:** README, AGENTS, bu dosya, envanterler, `docs/` altında demo senaryosu, rapor taslağı ve kontrol listesi.
 - **Değerlendirme:** Gerçekleşmemiş işlem yazılmadı; test edilemeyen noktalar (Firebase modu) açıkça belirtildi.
 - **Manuel düzeltmeler:** Öğrencinin rapor taslağını kendi gözlemleriyle tamamlaması gerekir.
+
+### 13. Ana sayfanın geniş ekranda referansla birebir karşılaştırılması
+- **Prompt:** "Ana sayfa birebir aynısı değil, farklılıklar var; tüm sayfayı inceleyip düzeltir misin?" (kullanıcı 1920 px ekran görüntüleriyle)
+- **Tespit:** İlk analiz 1040 px'te yapılmıştı; referans ≥1200 px'te farklı bir düzene geçiyor. Farklar: iki satırlı header (üst şerit + KATEGORİLER/menü + ortada logo + satır içi arama), %95 genişlikte içerik, header zemininin içeriğin arkasına uzanması, beyaz çerçeveli slider + mobil uygulama bandı, eğik kapak kolajı, daha büyük kampanya kartları, eksik "Öne Çıkan Kategorilerimiz" ve "Son Gezdiklerim" bölümleri, container genişliğindeki "Kitapçılarımız Öneriyor" bloğu, ekran genişliğinde "Sıradaki kitabı…" slider'ı ve alt bannerlar. Logo yazısı kitap simgesiyle çakışıyordu.
+- **Çıktı:** Yeni masaüstü header, `--navy-band` zemini ve `.is-home` düzeni, `CategoryTagCloud`, `ReviewsBanner`, `RecentlyViewed`, yeniden çizilen `PromoCard`/`HeroSlider`, `/kitabevleri` sayfası (örnek mağaza bilgileri), örnek QR kodları (gerçek uygulama olmadığını söyleyen metin içerir).
+- **Değerlendirme:** 1920/1440/1200/1100/768/390 px'te smoke testi (taşma, konsol hatası, durum kodu) ve 26 adımlı akış testi geçti; ekran görüntüleri referansla yan yana karşılaştırıldı.
+- **Manuel düzeltmeler:** `aspect-ratio` + `min-height` birlikteliği yorum bandını taşırıyordu; DemoNotice lacivert zeminin altında kalıyordu; header araması masaüstünde artık her zaman görünür olduğu için akış testi güncellendi.

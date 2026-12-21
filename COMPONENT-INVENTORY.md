@@ -16,7 +16,7 @@ Hiyerarşi: **Atom → Molecule → Organism → Template (layout) → Page**. B
 | BaseLogo | Özgün logo (gerçek logo kullanılmadı) | Header logosu |
 | BackToTop | Sağ alttaki turuncu yuvarlak "yukarı" butonu | Aynı |
 
-## Molecules (21) — `components/molecules`
+## Molecules (23) — `components/molecules`
 | Bileşen | Görev |
 |---|---|
 | **BookCard** | Referans kitap kartı: kapak, 2 satırlık ortalı başlık, turuncu yazar, lacivert fiyat, gri→turuncu "Sepete Ekle", şerit ve TÜKENDİ |
@@ -36,9 +36,11 @@ Hiyerarşi: **Atom → Molecule → Organism → Template (layout) → Page**. B
 | ToastItem, AppModal, DataState | Bildirim, erişilebilir modal (ESC, dışarı tıklama, odak tuzağı), yükleniyor/hata/boş durumu |
 | BlogCard, PromoCard, BookstorePickCard | Ana sayfa blog (yuvarlak görsel), kampanya kartı (hover'da büyür), kitapçı önerisi |
 | BookPicker | Yönetim paneli: sıralı kitap listesi seçici |
+| CategoryTagCloud | Ana sayfa "Öne Çıkan Kategorilerimiz" etiket bulutu (farklı boyut/renkte #Kategori bağlantıları) |
+| ReviewsBanner | Ana sayfa "Kitap Yorumlarımız…" bandı (özgün SVG illüstrasyon + soluk yorum kartları) |
 
-## Organisms (25) — `components/organisms`
-AppHeader, AppFooter, MiniCart, CategoryDrawer, CategoryMenu, MobileBottomNav, HeroSlider, FeaturedBookSlider, BooksellerPromo, BookCarousel, BookGrid, ListingLayout, ListingHeader, CategoryListing, LoginModal, AddressFormModal, CheckoutSummary, OrderDetail, ConfirmDialog, CoverLightbox, ToastContainer, AccountNav, AdminSidebar, StaticPage, DemoNotice.
+## Organisms (26) — `components/organisms`
+AppHeader, AppFooter, MiniCart, CategoryDrawer, CategoryMenu, MobileBottomNav, HeroSlider, FeaturedBookSlider, BooksellerPromo, BookCarousel, BookGrid, ListingLayout, ListingHeader, CategoryListing, LoginModal, AddressFormModal, CheckoutSummary, OrderDetail, ConfirmDialog, CoverLightbox, ToastContainer, AccountNav, AdminSidebar, StaticPage, DemoNotice, RecentlyViewed ("Son Gezdiklerim").
 
 ## Templates / Layouts (5) — `layouts/`
 `default` (müşteri arayüzü), `auth` (üyelik), `account` (hesabım), `checkout` (sepet/ödeme — referanstaki sade header), `admin` (müşteri arayüzünden ayrı koyu tema).

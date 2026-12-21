@@ -59,6 +59,7 @@ Render: **SSR** sunucu tarafında, **SSG** derleme sırasında statik, **CSR** y
 | 52 | Admin kullanıcılar | — | `/admin/kullanicilar`, `/admin/kullanicilar/[uid]` | Yönetim / CSR | AddressCard | ✅ |
 | 53 | Admin içerik yönetimi | — | `/admin/icerik` | Yönetim / CSR | BookPicker, AppModal | ✅ |
 | 54 | 404 / hata | — | `error.vue` | Hata | SearchBar | ✅ |
+| 55 | Kitabevlerimiz | `/kitabevleri` | `/kitabevleri` | Kurumsal / SSG | Breadcrumb (örnek mağaza bilgileri, şehir filtresi) | ✅ |
 
 Ek sunucu rotaları: `/sitemap.xml` (dinamik), `/robots.txt` (statik), `/api/**` (Express vekili).
 Referansta olup projede **olmayanlar**: "İş Çocuk" alt sitesi (`/is-cocuk`), "Kitap Yorumları" sayfası, "En çok incelenen 50 kitap", "Tadımlık" PDF önizleme — kapsam dışı bırakıldı (bkz. README "Bilinen eksikler").

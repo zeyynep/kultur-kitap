@@ -4,7 +4,8 @@ import { badRequest, notFound, ok, okPage, paginate, qBool, qNum, qStr } from '.
 import {
   authorsWithCounts, categoryTree, categoryWithDescendants, filterBooks, findBookBySlug, getAuthors, getBanners, getBlog, getBooks,
   getCampaigns, getCatalogs, getCategories, getHomeLists, getRecommendations, getSeries, getTranslators, isSortOption,
-  seriesWithCounts, sortBooks, toDetail, toSummaries, toSummary
+  seriesWithCounts, sortBooks, toDetail, toSummaries, toSummary,
+  authorHighlights, isNewBookGroup, NEW_BOOK_GROUPS, NEW_BOOK_GROUP_TITLES, newBooksByGroup
 } from '../services/catalogService'
 import { getBestsellerIds, isPeriod } from '../services/salesService'
 
@@ -108,6 +109,11 @@ export function listAuthors(req: Request, res: Response): void {
   ok(res, list)
 }
 
+/** GET /api/authors/highlights — Yazarlar sayfasındaki öne çıkan etiketler ve yazar şeritleri */
+export function authorsHighlights(_req: Request, res: Response): void {
+  ok(res, authorHighlights())
+}
+
 /** GET /api/authors/:slug — yazar veya çevirmen sayfası (referansta ikisi de /yazarlar altında) */
 export function getAuthor(req: Request, res: Response): void {
   const slug = String(req.params.slug)
@@ -168,12 +174,28 @@ export function bestSellers(req: Request, res: Response): void {
 
 function listByTag(tag: 'new' | 'reprint', req: Request, res: Response): void {
   const sort = qStr(req.query.sort)
+  const group = qStr(req.query.group)
+  if (tag === 'new' && group) {
+    if (!isNewBookGroup(group)) throw badRequest('Geçersiz grup')
+    const list = isSortOption(sort) ? sortBooks(newBooksByGroup(group), sort) : newBooksByGroup(group)
+    const { items, pagination } = paginate(list, qNum(req.query.page, 1), qNum(req.query.limit, 20, 1, 100))
+    okPage(res, toSummaries(items), pagination)
+    return
+  }
   const books = filterBooks({ tag, sort: isSortOption(sort) ? sort : tag === 'new' ? 'date-desc' : 'bestseller', category: qStr(req.query.category) || undefined })
   const { items, pagination } = paginate(books, qNum(req.query.page, 1), qNum(req.query.limit, 20, 1, 100))
   okPage(res, toSummaries(items), pagination)
 }
 
 export const newBooks = (req: Request, res: Response): void => listByTag('new', req, res)
+
+/** GET /api/new-books/sections — "Yeni Çıkanlar" sayfasındaki raf bölümleri (her grupta en fazla 15 kitap) */
+export function newBookSections(_req: Request, res: Response): void {
+  ok(res, NEW_BOOK_GROUPS.map((key) => {
+    const list = newBooksByGroup(key)
+    return { key, title: NEW_BOOK_GROUP_TITLES[key], total: list.length, books: toSummaries(list.slice(0, 15)) }
+  }).filter((s) => s.total > 0))
+}
 export const reprints = (req: Request, res: Response): void => listByTag('reprint', req, res)
 
 /** GET /api/recommendations — Kitapçılarımız Öneriyor */

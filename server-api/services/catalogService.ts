@@ -194,3 +194,79 @@ export function seriesWithCounts(): BookSeriesWithCount[] {
 export function newId(prefix: string): string {
   return `${prefix}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`
 }
+
+/* ---------- Yeni çıkanlar grupları (referanstaki "Yeni Çıkan Kurgu / Çocuk / Kurgu Dışı / Bu Ayın / Bu Yılın" bölümleri) ---------- */
+
+export const NEW_BOOK_GROUPS = ['kurgu', 'cocuk', 'kurgu-disi', 'bu-ay', 'bu-yil'] as const
+export type NewBookGroup = (typeof NEW_BOOK_GROUPS)[number]
+
+export const NEW_BOOK_GROUP_TITLES: Record<NewBookGroup, string> = {
+  kurgu: 'Yeni Çıkan Kurgu Kitapları',
+  cocuk: 'Yeni Çıkan Çocuk Kitapları',
+  'kurgu-disi': 'Yeni Çıkan Kurgu Dışı Kitapları',
+  'bu-ay': 'Bu Ayın Yeni Çıkan Kitapları',
+  'bu-yil': 'Bu Yılın Yeni Çıkan Kitapları'
+}
+
+export function isNewBookGroup(v: string): v is NewBookGroup {
+  return (NEW_BOOK_GROUPS as readonly string[]).includes(v)
+}
+
+const CHILD_ROOTS = ['cat-cocuk-okul-cagi', 'cat-cocuk-okul-oncesi', 'cat-cocuk-resimli-kitaplar', 'cat-is-cocuk-klasikleri', 'cat-cocuk-setleri']
+const FICTION_PATTERN = /roman|oyku|hikaye|siir|tiyatro|edebiyat|cagdas-dunya/
+
+/**
+ * Bir grubun kitapları (yayın tarihine göre yeniden eskiye).
+ * Kurgu / çocuk / kurgu dışı: son 24 ayda çıkanlar; "bu ay": yönetimin "yeni" işaretlediği kitaplar; "bu yıl": içinde bulunulan yılda çıkanlar.
+ */
+export function newBooksByGroup(group: NewBookGroup, now: Date = new Date()): Book[] {
+  const books = getBooks()
+  const childIds = new Set<string>()
+  for (const root of CHILD_ROOTS) for (const id of categoryWithDescendants(root)) childIds.add(id)
+  const isChild = (b: Book) => b.categoryIds.some((id) => childIds.has(id))
+  const isFiction = (b: Book) => !isChild(b) && b.categoryIds.some((id) => FICTION_PATTERN.test(id))
+  const yearAgo = new Date(now.getTime() - 2 * 365 * 86_400_000).toISOString().slice(0, 10)
+  const recent = (b: Book) => b.publishDate >= yearAgo
+  let list: Book[]
+  switch (group) {
+    case 'kurgu': list = books.filter((b) => recent(b) && isFiction(b)); break
+    case 'cocuk': list = books.filter((b) => recent(b) && isChild(b)); break
+    case 'kurgu-disi': list = books.filter((b) => recent(b) && !isChild(b) && !isFiction(b)); break
+    case 'bu-ay': list = books.filter((b) => b.isNew); break
+    case 'bu-yil': list = books.filter((b) => b.publishDate.startsWith(String(now.getFullYear()))); break
+  }
+  return sortBooks(list, 'date-desc')
+}
+
+/* ---------- Yazarlar sayfası öne çıkan listeleri ---------- */
+
+export interface AuthorHighlights {
+  featured: AuthorWithCount[]
+  children: AuthorWithCount[]
+  popular: AuthorWithCount[]
+  classics: AuthorWithCount[]
+}
+
+/**
+ * Referanstaki "Öne Çıkan Yazarlarımız" etiketleri ve üç yazar şeridi için listeler:
+ * çocuk kitabı yazarları, en çok satan yazarlar (toplam satış) ve 1950'den önce ölmüş klasik yazarlar.
+ */
+export function authorHighlights(): AuthorHighlights {
+  const books = getBooks()
+  const authors = authorsWithCounts().filter((a) => a.bookCount > 0)
+  const childIds = new Set<string>()
+  for (const root of CHILD_ROOTS) for (const id of categoryWithDescendants(root)) childIds.add(id)
+  const sales = new Map<string, number>()
+  const childAuthors = new Set<string>()
+  for (const b of books) {
+    sales.set(b.authorId, (sales.get(b.authorId) ?? 0) + b.salesCount)
+    if (b.categoryIds.some((id) => childIds.has(id))) childAuthors.add(b.authorId)
+  }
+  const bySales = [...authors].sort((a, b) => (sales.get(b.id) ?? 0) - (sales.get(a.id) ?? 0))
+  return {
+    featured: bySales.slice(0, 11),
+    children: bySales.filter((a) => childAuthors.has(a.id)).slice(0, 10),
+    popular: bySales.filter((a) => !childAuthors.has(a.id)).slice(0, 10),
+    classics: [...authors].filter((a) => typeof a.deathYear === 'number' && a.deathYear < 1950).sort((a, b) => b.bookCount - a.bookCount).slice(0, 10)
+  }
+}

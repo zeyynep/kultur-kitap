@@ -64,6 +64,30 @@ describe('Katalog API', () => {
   })
 })
 
+describe('Yeni çıkanlar ve yazarlar sayfası uçları', () => {
+  it('yeni çıkanlar bölümleri ve grup listesi', async () => {
+    const r = await request(app).get('/api/new-books/sections')
+    expect(r.status).toBe(200)
+    expect(r.body.data.length).toBeGreaterThan(0)
+    for (const s of r.body.data) {
+      expect(s.books.length).toBeLessThanOrEqual(15)
+      const dates = s.books.map((b: { slug: string }) => b.slug)
+      expect(dates.length).toBe(new Set(dates).size)
+    }
+    const g = await request(app).get('/api/new-books?group=kurgu-disi&limit=5')
+    expect(g.status).toBe(200)
+    expect(g.body.pagination.limit).toBe(5)
+    const bad = await request(app).get('/api/new-books?group=yok')
+    expect(bad.status).toBe(400)
+  })
+  it('öne çıkan yazar listeleri', async () => {
+    const r = await request(app).get('/api/authors/highlights')
+    expect(r.status).toBe(200)
+    expect(r.body.data.featured.length).toBeGreaterThan(0)
+    expect(r.body.data.classics.every((a: { deathYear: number | null }) => typeof a.deathYear === 'number' && a.deathYear < 1950)).toBe(true)
+  })
+})
+
 describe('Arama API', () => {
   it('Türkçe karakter ve büyük/küçük harf duyarsız arama', async () => {
     const r = await request(app).get('/api/search?q=SUC%20VE%20CEZA')

@@ -39,7 +39,7 @@ export function splitPrice(n: number): { whole: string; cents: string } {
 
 export function findCoupon(code: string | null | undefined): Coupon | null {
   if (!code) return null
-  const c = code.trim().toLocaleUpperCase('tr-TR')
+  const c = code.trim().toUpperCase().replace(/İ/g, 'I')
   return COUPONS.find((x) => x.code === c) ?? null
 }
 

@@ -193,8 +193,11 @@ const assert = (cond, msg) => { if (!cond) throw new Error(msg) }
   await watch(page)
   await step('Header araması: anlık öneri + Türkçe karakter duyarsız', async () => {
     await page.goto(BASE, { waitUntil: 'networkidle' })
-    await page.click('button[aria-label="Arama"]')
-    await page.fill('.sb__input', 'donusum')
+    // ≥1200px: arama kutusu header'da görünür; daha dar ekranlarda büyüteç düğmesiyle açılır
+    const inline = page.locator('.hdr__inline-search .sb__input')
+    const input = (await inline.isVisible()) ? inline : page.locator('#hdr-search .sb__input')
+    if (!(await inline.isVisible())) await page.click('button[aria-label="Arama"]')
+    await input.fill('donusum')
     await page.waitForSelector('.sb__opt >> text=Dönüşüm', { timeout: 8000 })
     await page.keyboard.press('Enter')
     await page.waitForURL('**/arama?q=donusum**')

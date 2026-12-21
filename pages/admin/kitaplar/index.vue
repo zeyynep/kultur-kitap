@@ -82,7 +82,7 @@ async function remove(b: Book) {
       <div class="ak__tools">
         <BaseInput v-model="q" type="search" placeholder="Kitap adı, ISBN veya yazar ara…" aria-label="Kitap ara" class="ak__search" />
         <BaseCheckbox v-model="lowStock">Yalnızca düşük stoklu (≤ 5)</BaseCheckbox>
-        <span class="muted" v-if="pagination">{{ pagination.total }} kitap</span>
+        <span v-if="pagination" class="muted">{{ pagination.total }} kitap</span>
       </div>
       <DataState :loading="loading && !books.length" :error="error" skeleton="list" :empty="!books.length" empty-text="Kitap bulunamadı." @retry="load">
         <div class="ak__scroll">

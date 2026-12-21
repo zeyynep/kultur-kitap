@@ -2,7 +2,7 @@
 import type { Address } from '~/types'
 
 withDefaults(defineProps<{ address: Address; selectable?: boolean; selected?: boolean; editable?: boolean }>(), { selectable: false, selected: false, editable: true })
-const emit = defineEmits<{ (e: 'select'): void; (e: 'edit'): void; (e: 'delete'): void; (e: 'default'): void }>()
+const emit = defineEmits<{ select: []; edit: []; delete: []; default: [] }>()
 </script>
 
 <template>

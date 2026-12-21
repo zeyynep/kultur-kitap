@@ -35,7 +35,7 @@ export function readJson<T>(file: string, fallback: T): T {
   if (!existsSync(p)) {
     ensureRuntime(file)
   }
-  let value: T = fallback
+  let value: T
   try {
     value = JSON.parse(readFileSync(p, 'utf8')) as T
   } catch {

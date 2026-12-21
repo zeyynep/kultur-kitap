@@ -5,7 +5,7 @@
  */
 import type { BookSummary } from '~/types'
 
-const props = defineProps<{ books: BookSummary[]; label: string; cardWidth?: number }>()
+const props = defineProps<{ books: BookSummary[]; label: string; cardWidth?: number; ranked?: boolean }>()
 const slideStyle = computed(() => (props.cardWidth ? { width: `${props.cardWidth}px` } : undefined))
 const track = ref<HTMLElement | null>(null)
 const atStart = ref(true)
@@ -30,10 +30,11 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
 </script>
 
 <template>
-  <div class="bc" role="region" :aria-label="label">
+  <div class="bc" :class="{ 'bc--ranked': ranked }" role="region" :aria-label="label">
     <button type="button" class="bc__arrow bc__arrow--prev" :disabled="atStart" aria-label="Önceki kitaplar" @click="scrollBy(-1)">❬</button>
     <div ref="track" class="bc__track" tabindex="0" @scroll.passive="update">
       <div v-for="(b, i) in books" :key="b.id" class="bc__slide" :style="slideStyle">
+        <span v-if="ranked" class="bc__rank">#{{ i + 1 }}</span>
         <BookCard :book="b" :eager="i < 4" />
       </div>
     </div>
@@ -45,7 +46,9 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
 .bc { position: relative; --bc-card: clamp(130px, 8.1vw, 158px); }
 .bc__track { display: flex; gap: 20px; margin: 0 -6px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; scrollbar-width: none; }
 .bc__track::-webkit-scrollbar { display: none; }
-.bc__slide { flex: 0 0 auto; width: var(--bc-card); scroll-snap-align: start; }
+.bc__slide { position: relative; flex: 0 0 auto; width: var(--bc-card); scroll-snap-align: start; }
+.bc__rank { position: absolute; left: 0; top: 0; z-index: 2; width: 34px; height: 34px; border-radius: 50%; background: var(--navy-700); color: #fff; font-weight: 700; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 6px rgb(0 0 0 / 25%); }
+.bc--ranked .bc__track { padding-top: 12px; padding-left: 12px; }
 .bc__arrow { position: absolute; top: 34%; z-index: 3; border: 0; background: transparent; font-size: 44px; line-height: 1; color: #111; padding: 0 2px; text-shadow: 0 0 4px #fff; }
 .bc__arrow:disabled { opacity: 0.15; cursor: default; }
 .bc__arrow--prev { left: -8px; }

@@ -1,3 +1,4 @@
+import { STORES } from '../../content/stores'
 /**
  * Dinamik sitemap: statik sayfalar + tüm kitap, kategori, yazar, dizi ve blog adresleri (Express API'den).
  */
@@ -43,6 +44,7 @@ export default defineEventHandler(async (event) => {
   ;(authors ?? []).forEach((a) => urls.add(`/yazar/${a.slug}`))
   ;(series ?? []).forEach((s) => urls.add(`/dizi/${s.slug}`))
   ;(blog ?? []).forEach((p) => urls.add(`/blog/${p.slug}`))
+  STORES.forEach((s) => urls.add(`/kitabevleri/${s.slug}`))
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls]
     .map((u) => `  <url><loc>${site}${u}</loc></url>`)

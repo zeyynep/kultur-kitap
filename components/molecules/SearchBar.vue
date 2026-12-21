@@ -2,7 +2,7 @@
 /** Arama kutusu: arama türü seçimi + anlık öneriler (debounce) + arama geçmişi */
 import type { SearchType } from '~/types'
 
-const props = withDefaults(defineProps<{ autofocus?: boolean; initialQuery?: string; initialType?: SearchType; variant?: 'header' | 'page' }>(), {
+const props = withDefaults(defineProps<{ autofocus?: boolean; initialQuery?: string; initialType?: SearchType; variant?: 'header' | 'page' | 'inline' }>(), {
   autofocus: false,
   initialQuery: '',
   initialType: 'all',
@@ -70,10 +70,12 @@ onMounted(() => {
 
 <template>
   <form class="sb" :class="`sb--${variant}`" role="search" @submit.prevent="submit">
-    <label class="sr-only" for="sb-type">Arama türü</label>
-    <select id="sb-type" v-model="type" class="sb__type" aria-label="Arama türü">
-      <option v-for="o in SEARCH_TYPE_OPTIONS" :key="o.value" :value="o.value">{{ o.label }}</option>
-    </select>
+    <template v-if="variant !== 'inline'">
+      <label class="sr-only" :for="`${listId}-type`">Arama türü</label>
+      <select :id="`${listId}-type`" v-model="type" class="sb__type" aria-label="Arama türü">
+        <option v-for="o in SEARCH_TYPE_OPTIONS" :key="o.value" :value="o.value">{{ o.label }}</option>
+      </select>
+    </template>
     <div class="sb__field">
       <input
         ref="input"
@@ -82,7 +84,7 @@ onMounted(() => {
         type="search"
         name="q"
         autocomplete="off"
-        placeholder="Kitap, yazar, ISBN veya anahtar kelime ara…"
+        :placeholder="variant === 'inline' ? 'Kitap, Yazar, ISBN Ara' : 'Kitap, yazar, ISBN veya anahtar kelime ara…'"
         aria-label="Arama"
         role="combobox"
         :aria-expanded="showPanel"
@@ -156,6 +158,14 @@ onMounted(() => {
 .sb__hist { display: flex; align-items: center; gap: 8px; padding: 6px 14px; font-size: 13.5px; }
 .sb__hist:hover { background: #f2f5fb; }
 .sb--page { box-shadow: 0 0 0 1px var(--line-strong); }
+/* Masaüstü header'daki satır içi arama kutusu (referans: beyaz kutu + gri büyüteç düğmesi) */
+.sb--inline { border-radius: 4px; box-shadow: none; }
+.sb--inline .sb__input { height: 32px; font-size: 15px; padding: 0 9px; border-radius: 4px 0 0 4px; color: #333; }
+.sb--inline .sb__input::placeholder { color: #777; }
+.sb--inline .sb__spin { top: 8px; }
+.sb--inline .sb__submit { width: 38px; background: #ced7e8; color: #8a93a3; border-radius: 0 4px 4px 0; }
+.sb--inline .sb__submit:hover { background: #b9c4da; color: #555; }
+.sb--inline .sb__panel { right: -38px; min-width: 360px; color: #333; }
 @media (max-width: 560px) {
   .sb__type { max-width: 92px; font-size: 12px; padding: 0 4px; }
   .sb__panel { right: -54px; }

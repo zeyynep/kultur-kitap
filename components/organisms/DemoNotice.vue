@@ -27,7 +27,7 @@ const message = computed(() => {
 </template>
 
 <style scoped>
-.dn { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 12px; background: #fff8e6; color: #6b4b00; padding: 6px 14px; text-align: center; }
+.dn { position: relative; z-index: 45; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 12px; background: #fff8e6; color: #6b4b00; padding: 6px 14px; text-align: center; }
 .dn--error { background: #fdecec; color: #8a1c1c; }
 .dn button { border: 0; background: none; color: inherit; padding: 2px; }
 </style>

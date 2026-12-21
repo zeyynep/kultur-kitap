@@ -293,6 +293,14 @@ p {
   gap: 26px 22px;
 }
 
+/* Masaüstünde referanstaki gibi ~130px genişlikte kartlar (1440px'te satırda 7 kitap) */
+@media (min-width: 1200px) {
+  .book-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 30px 24px;
+  }
+}
+
 @media (max-width: 1200px) {
   .book-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));

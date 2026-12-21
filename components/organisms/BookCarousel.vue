@@ -1,0 +1,53 @@
+<script setup lang="ts">
+/**
+ * Yatay kaydırmalı kitap slider'ı — referanstaki gibi kenarlarda büyük "❬ ❭" okları.
+ * CSS scroll-snap kullanılır (dokunmatikte kaydırılabilir, klavyeyle oklar çalışır).
+ */
+import type { BookSummary } from '~/types'
+
+withDefaults(defineProps<{ books: BookSummary[]; label: string; cardWidth?: number }>(), { cardWidth: 135 })
+const track = ref<HTMLElement | null>(null)
+const atStart = ref(true)
+const atEnd = ref(false)
+
+function update() {
+  const el = track.value
+  if (!el) return
+  atStart.value = el.scrollLeft <= 4
+  atEnd.value = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4
+}
+function scrollBy(dir: 1 | -1) {
+  const el = track.value
+  if (!el) return
+  el.scrollBy({ left: dir * Math.max(el.clientWidth - 120, 160), behavior: 'smooth' })
+}
+onMounted(() => {
+  update()
+  window.addEventListener('resize', update)
+})
+onBeforeUnmount(() => window.removeEventListener('resize', update))
+</script>
+
+<template>
+  <div class="bc" role="region" :aria-label="label">
+    <button type="button" class="bc__arrow bc__arrow--prev" :disabled="atStart" aria-label="Önceki kitaplar" @click="scrollBy(-1)">❬</button>
+    <div ref="track" class="bc__track" tabindex="0" @scroll.passive="update">
+      <div v-for="(b, i) in books" :key="b.id" class="bc__slide" :style="{ width: `${cardWidth}px` }">
+        <BookCard :book="b" :eager="i < 4" />
+      </div>
+    </div>
+    <button type="button" class="bc__arrow bc__arrow--next" :disabled="atEnd" aria-label="Sonraki kitaplar" @click="scrollBy(1)">❭</button>
+  </div>
+</template>
+
+<style scoped>
+.bc { position: relative; }
+.bc__track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; scrollbar-width: none; }
+.bc__track::-webkit-scrollbar { display: none; }
+.bc__slide { flex: 0 0 auto; scroll-snap-align: start; }
+.bc__arrow { position: absolute; top: 34%; z-index: 3; border: 0; background: transparent; font-size: 44px; line-height: 1; color: #111; padding: 0 2px; text-shadow: 0 0 4px #fff; }
+.bc__arrow:disabled { opacity: 0.15; cursor: default; }
+.bc__arrow--prev { left: -8px; }
+.bc__arrow--next { right: -8px; }
+@media (max-width: 560px) { .bc__arrow { display: none; } .bc__track { gap: 12px; } }
+</style>

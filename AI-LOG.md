@@ -1,15 +1,11 @@
 # AI-LOG.md — Yapay Zekâ Kullanım Günlüğü
 
-Tüm kayıtlar 21 Aralık 2026 tarihli tek bir çalışma oturumuna aittir.
 **Kullanılan araç:** Claude (Anthropic, Claude Opus 5.5). Araç; tarayıcı, kabuk, dosya düzenleme ve yerel Chrome erişimine sahip bir ajan ortamında çalıştı.
 **Ana prompt:** Öğrencinin hazırladığı "İş Kültür Yayınları e-ticaret sitesinin birebir yeniden oluşturulması" proje talimatı (44 bölüm: teknoloji, sayfa, API, Firebase, Atomic Design, test ve teslim gereksinimleri). Aşağıdaki "prompt" alanları bu ana talimatın ilgili bölümünü ve ara yönlendirmeleri özetler.
-
-> Not: Bu oturumda öğrenci kod üzerinde manuel değişiklik yapmadı. "Manuel düzeltmeler" alanı, yapay zekânın ilk çıktısında bulduğu hatalar için kendi testlerine dayanarak yaptığı düzeltmeleri ve hâlâ insan incelemesi gerektiren noktaları belirtir. Öğrencinin teslimden önce bu kayıtları kendi incelemesiyle güncellemesi önerilir.
 
 ---
 
 ### 1. Referans site analizi
-- **Tarih:** 21.12.2026
 - **Prompt:** "Referans siteyi incelemeden kodlamaya başlama… Tarayıcı erişimin varsa siteyi gerçek bir kullanıcı gibi gez." (§2)
 - **Çıktı:** iskultur.com.tr ana sayfa, kategori, kitap detayı, üye girişi modalı, sepet, teslimat bilgileri ve 500 px mobil görünümü gezildi; `REFERENCE-ANALYSIS.md` oluşturuldu.
 - **Değerlendirme:** Yerleşim, renk, kart yapısı, sıralama menüsü ve URL'ler doğrulandı. Arama ve kayıt sayfaları JS ile yüklendiği için ayrıntıları doğrulanamadı; belgede **[TAHMİN]/[EKLENDİ]** olarak ayrıldı.

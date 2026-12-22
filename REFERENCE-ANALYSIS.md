@@ -1,6 +1,5 @@
 # REFERENCE-ANALYSIS.md — iskultur.com.tr Referans Analizi
 
-İnceleme tarihi: 21 Aralık 2026 (İstanbul saati ile 00:20 civarı).
 İnceleme yöntemi: Bulut tarayıcıda (1040px masaüstü ve 500px mobil görünüm) gerçek kullanıcı gibi gezinme, ekran görüntüleri ve erişilebilirlik ağacı (DOM) incelemesi; ek olarak bazı sayfaların metin çıktısı.
 
 > **Etiketleme kuralı:** Bu belgede **[DOĞRULANDI]** ile işaretlenen her şey referans sitede doğrudan gözlendi. **[TAHMİN]** ölçüm aracı olmadan ekran görüntüsünden yaklaşık olarak çıkarılan değerlerdir (ör. piksel ölçüleri, renk kodları). **[EKLENDİ]** referansta olmayan, ödev gereksinimi nedeniyle projeye eklenen özelliklerdir.

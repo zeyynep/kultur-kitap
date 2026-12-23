@@ -1,35 +1,126 @@
-# Proje Raporu Taslağı (en fazla 2 sayfa)
+# Kültür Kitap Yayınları – Proje Raporu
 
-> Öğrenci tarafından kendi gözlem ve değerlendirmeleriyle tamamlanmalıdır. Köşeli parantezli alanları doldurun.
-
-**Ders:** Web Programlama · **Öğrenci:** [Ad Soyad, numara] · **Tarih:** [ ]
+**Ders:** Web Programlama
+**Öğrenci:** Zeynep Uzun
+**Öğrenci Numarası:** 230101089
 
 ## 1. Amaç ve kapsam
-Türkiye İş Bankası Kültür Yayınları'nın (iskultur.com.tr) kullanıcıya açık web deneyimi; ana sayfa, kategori, kitap detayı, arama, okuma listesi, sepet, üyelik, sipariş ve kurumsal sayfalarıyla Nuxt 3 ve Express kullanılarak yeniden oluşturuldu. Ödev gereği ayrı bir yönetim paneli eklendi. Telif nedeniyle kurgusal marka ve özgün görseller kullanıldı.
+
+Bu projenin amacı, Türkiye İş Bankası Kültür Yayınları
+(iskultur.com.tr) web sitesindeki e-ticaret deneyimini analiz
+ederek Nuxt 3 ve Express teknolojileriyle eğitim amaçlı bir
+kitap satış uygulaması geliştirmektir.
+
+Projede ana sayfa, kategori, kitap detayı, arama, okuma
+listesi, sepet, üyelik, sipariş ve kurumsal sayfalar
+oluşturulmuştur. Ödev gereksinimleri doğrultusunda ayrıca
+bir yönetim paneli geliştirilmiştir. Kurgusal marka ve
+özgün görseller kullanılmıştır.
 
 ## 2. Referans analizi yöntemi
-Site tarayıcıda masaüstü ve mobil genişlikte gezildi; bölüm sırası, kart yapısı, renkler, URL biçimleri ve etkileşimler `REFERENCE-ANALYSIS.md`'de "doğrulandı / tahmin / eklendi" ayrımıyla belgelendi.
 
-## 3. Mimari
-- **Ön yüz:** Nuxt 3, Atomic Design (18 atom, 21 molecule, 25 organism, 5 layout), 8 Pinia store, 14 composable, 4 route middleware.
-- **API:** Express 5 + TypeScript; katalog JSON dosyalarında, kullanıcı verileri Firestore'da (Firebase Admin). Yetki ve fiyat/stok doğrulaması sunucuda.
-- **Render:** SSR (katalog, SEO), SSG (yasal sayfalar), CSR (sepet, hesap, admin).
-- [Mimari diyagramı ekleyin]
+Referans site masaüstü ve mobil ekran boyutlarında
+incelenmiştir. Sayfa yapıları, navigasyon, kitap kartları,
+renkler, URL biçimleri ve kullanıcı etkileşimleri analiz
+edilmiştir.
+
+Gözlemler REFERENCE-ANALYSIS.md dosyasında doğrulanan,
+tahmin edilen ve projeye eklenen özellikler şeklinde
+belgelenmiştir. Sayfa, bileşen ve etkileşim envanterleri
+hazırlanmıştır.
+
+## 3. Proje mimarisi
+
+- Ön yüz: Nuxt 3, Vue 3 ve TypeScript.
+- Bileşen mimarisi: Atomic Design.
+- Durum yönetimi: 8 Pinia store.
+- Yeniden kullanılabilir mantık: 14 composable.
+- Sayfa erişim kontrolü: 4 middleware.
+- Sunucu: Express 5 ve TypeScript.
+- Katalog verileri: Yerel JSON API.
+- Kimlik doğrulama: Firebase Authentication.
+- Kullanıcı verileri: Cloud Firestore ve Firebase Admin SDK.
+
+Render stratejileri olarak katalog sayfalarında SSR,
+statik bilgilendirme sayfalarında SSG, hesap ve yönetim
+sayfalarında CSR kullanılmıştır.
+
+### Mimari diyagram
+
+```
+Kullanıcı / Tarayıcı
+         |
+         v
+Nuxt 3 + Vue 3 -----> Firebase Authentication
+         |
+         v
+     Express API
+       /     \
+      v       v
+Yerel JSON   Cloud Firestore
+(Katalog)    (Kullanıcı verileri)
+```
 
 ## 4. Öne çıkan özellikler
-Türkçe karakter duyarsız anlık arama · URL'de korunan sıralama/filtre · Dönemlik ve kategoriye göre çok satanlar · Misafir/üye sepeti ve girişte birleştirme · 60 saniyelik fiyat/stok kontrolü · Üyeli/misafir ödeme simülasyonu · Sipariş takip · Yönetim paneli · Sitemap ve yapılandırılmış veri.
+
+- Türkçe karakter duyarsız arama ve anlık öneriler.
+- Kategori filtreleme, sıralama ve sayfalama.
+- Misafir ve üye sepeti yönetimi.
+- Sunucu tarafında fiyat ve stok doğrulaması.
+- İndirim kodu ve ödeme simülasyonu.
+- E-posta doğrulama ve şifre sıfırlama.
+- Sipariş takibi ve okuma listesi.
+- Kitap, kategori, kullanıcı, sipariş ve içerik yönetimi.
+- Responsive tasarım ve SEO yapılandırması.
 
 ## 5. Test ve kalite
-28 Vitest birim/API testi; 44 sayfanın 7 genişlikte (1920–360 px) HTTP, konsol hatası ve yatay taşma kontrolü; 26 adımlık uçtan uca akış testi; tip kontrolü, ESLint ve production build hatasız.
+
+Projede Vitest birim ve API testleri, uçtan uca kullanıcı
+akışı testleri ve farklı ekran genişliklerine yönelik
+kontroller bulunmaktadır.
+
+Gerçek Firebase projesi oluşturularak üyelik, e-posta
+doğrulama, şifre sıfırlama ve giriş işlemleri test edilmiştir.
+Kullanıcı, sepet, okuma listesi, adres ve sipariş
+koleksiyonlarının Firestore üzerinde oluştuğu gözlemlenmiştir.
+
+Yönetim paneline giriş ve giriş yapmamış kullanıcıların
+yönetim API'sine erişememesi kontrol edilmiştir.
+
+Proje Git ile sürümlendirilmiş ve 52 commit içeren kaynak
+kod deposu GitHub'a yüklenmiştir.
 
 ## 6. Karşılaşılan sorunlar ve çözümler
-- Hydration uyuşmazlıkları (oturum/sepet durumu) → `useHydrated` ile istemcide gösterim.
-- Türkçe büyük harf dönüşümünün indirim kodlarını bozması → testle yakalanıp düzeltildi.
-- Firebase anahtarı olmadan geliştirme → aynı arayüzü uygulayan demo depo.
-- [Kendi gözlemlerinizi ekleyin]
+
+- Hydration uyuşmazlıkları istemci tarafında kontrollü
+  gösterim ile giderilmiştir.
+- Türkçe karakter dönüşümünden kaynaklanan indirim kodu
+  sorunları düzeltilmiştir.
+- Firebase yapılandırması bulunmadığında çalışabilen
+  alternatif demo modu geliştirilmiştir.
+- Yerel sunuculardaki port çakışmaları giderilmiş ve
+  Firebase bağlantısı yeniden kontrol edilmiştir.
+- Gizli ortam değişkenlerinin GitHub'a yüklenmemesi
+  için .gitignore ve Git geçmişi kontrol edilmiştir.
 
 ## 7. Yapay zekâ kullanımı
-Ayrıntılar `AI-LOG.md`'de. [Kendi değerlendirmeniz: yapay zekânın katkısı, kontrol ettiğiniz noktalar, öğrendikleriniz]
+
+Yapay zekâdan gereksinim analizi, geliştirme planı,
+kod oluşturma, hata çözümü, test ve dokümantasyon
+aşamalarında destek alınmıştır.
+
+Firebase kurulumu, kullanıcı işlemleri, sipariş
+kayıtları ve GitHub yükleme işlemleri uygulamalı
+olarak kontrol edilmiştir. Süreç boyunca kullanılan
+yapay zekâ desteği AI-LOG.md dosyasında belgelenmiştir.
 
 ## 8. Sınırlılıklar ve geliştirme önerileri
-Firebase modunun gerçek projeyle testi, gerçek ödeme altyapısı (iyzico/Stripe test modu), katalog verisinin Firestore'a taşınması, görsel regresyon testleri.
+
+Ödeme işlemleri simülasyondur ve gerçek kart bilgileri
+alınmamaktadır. Katalog verileri yerel JSON dosyalarında
+tutulmaktadır. Bazı sayfalarda görsel düzen ve içerik
+farklılıkları bulunmaktadır.
+
+Gelecekte gerçek ödeme altyapısı entegrasyonu, görsel
+regresyon testleri ve içeriklerin geliştirilmesi
+planlanabilir.
